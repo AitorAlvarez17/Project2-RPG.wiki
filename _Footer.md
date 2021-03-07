@@ -6,11 +6,11 @@ We present {title} from FM Studios, a group of exciting students working on a un
 ## Behind FM Studios
 * Aitor Álvarez - Team Leader - [@AitorAlvarez17](https://github.com/AitorAlvarez17)
 * Oscar Cuatrecasas - {ROL} - [@oca99](https://github.com/OCA99)
-* Irene Hernandez - {ROL} - [@oca99](https://github.com/OCA99)
-* Paula Hitz - {ROL} - [@oca99](https://github.com/OCA99)
-* Eduard Minguell- {ROL} - [@oca99](https://github.com/Eduardiko)
-* Andres Sanchez - {ROL} - [@oca99](https://github.com/WestGamesLOL)
-* Telmo Beroiz - {ROL} - [@oca99](https://github.com/Telmiyo)
+* Irene Hernandez - {ROL} - [@ihedud](https://github.com/ihedud)
+* Paula Hitz - {ROL} - [@paulahitz8](https://github.com/paulahitz8)
+* Eduard Minguell- {ROL} - [@Eduardiko](https://github.com/Eduardiko)
+* Andres Sanchez - {ROL} - [@WestGamesLOL](https://github.com/WestGamesLOL)
+* Telmo Beroiz - {ROL} - [@Telmiyo](https://github.com/Telmiyo)
 
 ## Index
 

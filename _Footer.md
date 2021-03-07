@@ -4,6 +4,7 @@ We present {title} from FM Studios, a group of exciting students working on a un
 ## Screenshot 
 
 ## Behind FM Studios
+We are 7 members on our team. A group of people with a lot of ideas and desire to create an enjoyable game!
 * Aitor Álvarez - Team Leader - [@AitorAlvarez17](https://github.com/AitorAlvarez17)
 * Oscar Cuatrecasas - {ROL} - [@oca99](https://github.com/OCA99)
 * Irene Hernandez - {ROL} - [@ihedud](https://github.com/ihedud)

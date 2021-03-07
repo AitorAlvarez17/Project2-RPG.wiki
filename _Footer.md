@@ -16,6 +16,10 @@ We are 7 members on our team. A group of people with a lot of ideas and desire t
 ## Index
 Here you can find a brief index with the links to the pages.
 
-1. 
-
-
+1. GDD
+2. TDD
+3. PRODUCTION PLAN
+4. GUI DESIGN DOCUMENT
+5. ART BIBLE
+6. AUDIO BIBLE
+7. QA WORKFLOW

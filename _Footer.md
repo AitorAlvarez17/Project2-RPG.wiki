@@ -14,7 +14,7 @@ We are 7 members on our team. A group of people with a lot of ideas and desire t
 * Telmo Beroiz - {ROL} - [@Telmiyo](https://github.com/Telmiyo)
 
 ## Index
-Here you can find all the links to our pages.
+Here you can find a brief index with the links to our pages.
 
 1. 
 

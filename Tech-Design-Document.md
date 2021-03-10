@@ -5,7 +5,7 @@
 - Memory: 100MB
 
 #### Resolution:
-- 960 x 540px
+- 1280 x 720px
 
 #### FPS:
 - 60FPS

@@ -1,4 +1,3 @@
-# Tech Design Document
 #### Hardware baseline:
 - CPU: Intel® Core™ i3 Processor
 - GPU: Intel® HD Graphics

@@ -2,7 +2,7 @@
 * [GUI Design Document](https://github.com/AitorAlvarez17/Project2-RPG/wiki/UI-Design-Document#gui-design-document)
 * [Menus and HUD](https://github.com/AitorAlvarez17/Project2-RPG/wiki/UI-Design-Document#menus-and-hud)
 * [Flowcharts](https://github.com/AitorAlvarez17/Project2-RPG/wiki/UI-Design-Document#flowcharts)
-* [Sprites]()
+* [Sprites](https://github.com/AitorAlvarez17/Project2-RPG/wiki/UI-Design-Document#sprites)
 
 
 # GUI Design Document

@@ -79,7 +79,7 @@ For the sprites in the game we decided to choose different asset packs. For the 
 
 ## Complementary Design
 To decorate and complete our world, we are using a couple of asset packs:
-- [__Modern Interiors__](https://limezu.itch.io/moderninteriors), by Lime Zu
-- [__Tiny Adventure Pack__](https://vryell.itch.io/tiny-adventure-pack-plus), by [Vryell](https://twitter.com/Vryell)
-- [__Tiny Farm Pack__](https://vryell.itch.io/tiny-farm-pack),  by [Vryell](https://twitter.com/Vryell)
-- [__Tiny Dungeon Pack__](https://vryell.itch.io/tiny-dungeon-pack), by [Vryell](https://twitter.com/Vryell)
+- [__Modern Interiors__](https://limezu.itch.io/moderninteriors), by [Lime Zu](https://limezu.itch.io/).
+- [__Tiny Adventure Pack__](https://vryell.itch.io/tiny-adventure-pack-plus), by [Vryell](https://twitter.com/Vryell).
+- [__Tiny Farm Pack__](https://vryell.itch.io/tiny-farm-pack),  by [Vryell](https://twitter.com/Vryell).
+- [__Tiny Dungeon Pack__](https://vryell.itch.io/tiny-dungeon-pack), by [Vryell](https://twitter.com/Vryell).

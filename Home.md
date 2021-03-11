@@ -14,7 +14,7 @@ We are 7 members on our team. A group of people with a lot of ideas and desire t
 * Telmo Beroiz - {ROL} - [@Telmiyo](https://github.com/Telmiyo)
 
 ## Index
-Here you can find a brief index with the links to the pages.
+Here you can find a brief index with the links to the pages of our wiki.
 
 1. [GDD](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Tech-Design-Document)
 2. [TDD](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Tech-Design-Document)

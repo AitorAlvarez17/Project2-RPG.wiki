@@ -75,7 +75,9 @@ These are three flowcharts that explain the navigation through the different men
 # Sprites
 
 ## Main Design
-For the sprites in the game we decided to choose different asset packs. For the village we decided to use the [__Serene Village__](https://limezu.itch.io/serenevillagerevamped)  pack, created by [Lime Zu](https://limezu.itch.io/). For the sewers we are going to use an asset pack from the same designer, [Fungus Cave](https://limezu.itch.io/fungus-cave).
+For the sprites in the game we decided to choose 2 different asset packs: 
+- [__Serene Village__](https://limezu.itch.io/serenevillagerevamped), by [Lime Zu](https://limezu.itch.io/).
+- [Fungus Cave](https://limezu.itch.io/fungus-cave), by [Lime Zu](https://limezu.itch.io/).
 
 ## Complementary Design
 To decorate and complete our world, we are using a couple of asset packs:

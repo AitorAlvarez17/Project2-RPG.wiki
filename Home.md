@@ -18,7 +18,7 @@ Here you can find a brief index with the links to the pages.
 
 1. [GDD](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Tech-Design-Document)
 2. [TDD](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Tech-Design-Document)
-3. PRODUCTION PLAN
+3. [PRODUCTION PLAN](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Production-Plan)
 4. GUI DESIGN DOCUMENT
 5. ART BIBLE
 6. AUDIO BIBLE

@@ -64,13 +64,13 @@ Screen Layout:
 These are three flowcharts that explain the navigation through the different menus:
 
 ## 1. Main Menu
-![mainmenu_flowchart](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/uidesigndocument/flowcharts/mainmenu.png)
+![mainmenu_flowchart](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/uidesigndocument/flowcharts/main_menu.png)
 
 ## 2. Pause Menu
-![pausemenu_flowchart](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/uidesigndocument/flowcharts/pausemenu.png)
+![pausemenu_flowchart](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/uidesigndocument/flowcharts/pause_menu.png)
 
 ## 3. Battle Menu
-![battlemenu_flowchart](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/uidesigndocument/flowcharts/battlemenu.png)
+![battlemenu_flowchart](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/uidesigndocument/flowcharts/battle_menu.png)
 
 # Sprites
 

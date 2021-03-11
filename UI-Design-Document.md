@@ -25,13 +25,61 @@ The main menu will have simple buttons with text. These are the following:
 - __Exit__: where the player can quit the game.
 
 Screen Layout:
-![mainmenu_screen](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/uidesigndocument/flowcharts/mainmenu.png)
+![mainmenu_screen](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/uidesigndocument/menulayouts/main_menu.png)
 
 
 ## 2. Pause Menu
+The pause menu is going to be accessed by pressing ESC. A little menu is going to appear giving the player the following options:
+- __Continue__: where the player can resume his or her game.
+- __Save__: where the player can save the game.
+- __Load__: where the player can load the previous save file.
+- __Settings__: where the player can access the settings of the game.
+- __Exit to main menu__: where the player can return to the main menu.
+
+Screen Layout:
+![pausemenu_screen](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/uidesigndocument/menulayouts/pause_menu.png)
 
 ## 3. Character Menu
+This menu is going to include the inventory, stats and equipment of the player. It is going to be accessed by clicking I or TAB. A screen is going to appear with the information about the objects the player is carrying as well as the stats and gear she or he has. This is all the information this screen is going to display:
+- __Inventory__: a list of the items the player has.
+- __Stats__: the stats of the player, including level, health and attack.
+- __Equipment__: the armor and weapon the character has equipped.
+
+Screen Layout:
+![charactermenu_screen](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/uidesigndocument/menulayouts/character_menu.png)
 
 ## 4. Battle Menu
+The battle menu, or screen, cannot be accessed. It will only appear when the player is in combat. After a short battle transition, this screen is going to appear. It is going to have any relevant information for the fight.
+
+Screen Layout:
+![battlemenu_screen](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/uidesigndocument/menulayouts/battle_hud.png)
 
 ## 5. In-game HUD
+THE HUD is not a menu, it is the information displayed in-game which is available to the player. The HUD is only going to contain a minimap to guide the player, and, when there is dialogue, a dialogue box.
+
+Screen Layout:
+![battlemenu_screen](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/uidesigndocument/menulayouts/ingame_hud.png)
+
+# Flowcharts
+These are three flowcharts that explain the navigation through the different menus:
+
+## 1. Main Menu
+![mainmenu_flowchart](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/uidesigndocument/flowcharts/mainmenu.png)
+
+## 2. Pause Menu
+![pausemenu_flowchart](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/uidesigndocument/flowcharts/pausemenu.png)
+
+## 3. Battle Menu
+![battlemenu_flowchart](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/uidesigndocument/flowcharts/battlemenu.png)
+
+# Sprites
+
+## Main Design
+For the sprites in the game we decided to choose different asset packs. For the village we decided to use the [__Serene Village__](https://limezu.itch.io/serenevillagerevamped)  pack, created by [Lime Zu](https://limezu.itch.io/). For the sewers we are going to use an asset pack from the same designer, [Fungus Cave](https://limezu.itch.io/fungus-cave).
+
+## Complementary Design
+To decorate and complete our world, we are using a couple of asset packs:
+- [__Modern Interiors__](https://limezu.itch.io/moderninteriors), by Lime Zu
+- [__Tiny Adventure Pack__](https://vryell.itch.io/tiny-adventure-pack-plus), by [Vryell](https://twitter.com/Vryell)
+- [__Tiny Farm Pack__](https://vryell.itch.io/tiny-farm-pack),  by [Vryell](https://twitter.com/Vryell)
+- [__Tiny Dungeon Pack__](https://vryell.itch.io/tiny-dungeon-pack), by [Vryell](https://twitter.com/Vryell)

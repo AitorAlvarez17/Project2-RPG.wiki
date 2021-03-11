@@ -40,7 +40,7 @@ Screen Layout:
 ![pausemenu_screen](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/uidesigndocument/menulayouts/pause_menu.png)
 
 ## 3. Character Menu
-This menu is going to include the inventory, stats and equipment of the player. It is going to be accessed by clicking I or TAB. A screen is going to appear with the information about the objects the player is carrying as well as the stats and gear she or he has. This is all the information this screen is going to display:
+This menu is going to include the inventory, stats and equipment of the player. It is going to be accessed by clicking I or TAB. A screen is going to appear with the information about the objects the player is carrying as well as the stats and gear they have. This is all the information this screen is going to display:
 - __Inventory__: a list of the items the player has.
 - __Stats__: the stats of the player, including level, health and attack.
 - __Equipment__: the armor and weapon the character has equipped.

@@ -128,9 +128,6 @@ Enemy 2:
 `Art:`
 * Scepter
 `Art:`
-
-***
-
 * Helmet
 `Art`:
 * Chest
@@ -139,6 +136,9 @@ Enemy 2:
 `Art`:
 * Boots
 `Art`:
+
+***
+
 * Potion
 `Art`:
 * Spider Web

@@ -26,7 +26,7 @@ As you can read on the wiki page about the GUI Design Document the only hud that
 
 ## Main Characters
 
-#Toisto - Main Character
+**Toisto - Main Character**
 
 She’s strong, as she is kept in the loop, she has this fighting instinct, she develops his
 personality starting as a calm, humble girl with a lot of curiosity to learn what is going on, as 
@@ -36,13 +36,13 @@ the first quest she stays in the first stage, as she rescues his mate, she black
 and starts the second stage, where she starts getting powerful and rising up his sense of 
 tyranny.
 
-#Tyhma - Companion
+**Tyhma - Companion**
 
 Calmed character, without great abilities to fight but with a lot of courage, it’s a more static 
 character than Jesus, without great influences during the history as he is not able to do great 
 things.
 
-#Hullu - Blacksmith
+**Hullu - Blacksmith**
 
 He has two personalities as we can identify them by his mood.
 First Personality:
@@ -52,13 +52,13 @@ Alternate personality:
 Absolute mad lad, he just screams about his new creations, hyperactive man with some crazy 
 energy, in this stage is where he wants to explain you everything about his products.
 
-#Pomo - Inkeeper
+**Pomo - Inkeeper**
 
 Serious woman with a strong personality, widely respected because of his common sense, 
 intelligence and sense of justice, she is introvert, a woman of few words. As we don’t know 
 really if it is a “shell” or if she’s really like that.
 
-#Kuolema - Reaper
+**Kuolema - Reaper**
 
 Tall man, he is serious and formal, always speaks in a formal register, he will say the same to 
 you unless you get his attention.

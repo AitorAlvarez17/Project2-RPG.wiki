@@ -34,7 +34,7 @@ Gamepad controls:
 ## Solutions
 There are three puzzles in total in the game. The first one can be found at the cemetery and it opens the entrance to the sewers. In order to solve the puzzle, players must touch the graves of the cemetery in a certain order. In case that they touch the correct grave an affirmation sound effect will play, but if the grave is not the one the player is supposed to touch, a sound effect indicating that it is incorrect will play and the player will have to start over. After touching all the graves in the correct order, the entrance will open.
 
-
+![image](file:///C:/Users/irene/Documents/UNI/SEGON/SEMESTRE%202/PROJECTE%20II/Puzzle1.PNG)
 
 The second puzzle is located at the sewers, after the second hand is kidnapped by a monster. The cage where the players’ friend is locked in can be unlocked with a pin, which is written on a poster on the wall. To successfully solve the puzzle, players can’t be caught by the guard monster and to avoid being seen they must hide behind a box that can be found in the room. The guard always follows the same path, so that players can anticipate its movements. After marking the correct pin, both the player and the second hand must sneak out of the room.
 

@@ -144,9 +144,14 @@ Slime:
 
 ***
 
-* Potion
-`Art`:
+* Health Potion
+`Art`:![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/arsenal/icons/consumables/rpg_icons_129.png)
+
+* Mana Potion
+`Art`:![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/arsenal/icons/consumables/rpg_icons_130.png)
+
 * Spider Web
 `Art`:
+
 * Bone
 `Art`:

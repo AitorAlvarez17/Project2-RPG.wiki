@@ -139,16 +139,19 @@ Flying eye:
 > `Art:`![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/arsenal/icons/staffs/rpg_icons_70.png)
 * Helmet
 
-> `Art`:
+> `Art`:![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/objects/helmet.png)
 * Chest
 
-> `Art`:
-* Pants
+> `Art`:![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/objects/chest.png)
+* Gloves
 
-> `Art`:
+> `Art`:![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/objects/gloves.png)
 * Boots
 
-> `Art`:
+> `Art`:![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/objects/boots.png)
+* Wizard's hat
+
+> `Art`:![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/objects/hat.png)
 
 ***
 
@@ -160,7 +163,7 @@ Flying eye:
 
 > `Art`:![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/arsenal/icons/consumables/rpg_icons_130.png)
 
-* Spider Web
+* Wood
 
 > `Art`:
 

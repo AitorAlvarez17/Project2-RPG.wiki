@@ -115,6 +115,7 @@ _cemetery because he is tired of the souls that have been bothering him for cent
 Enemy 1:
 * Concept Art:
 > `Sprite:`
+
 Enemy 2:
 * Concept Art:
 > `Sprite:`

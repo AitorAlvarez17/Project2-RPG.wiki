@@ -164,6 +164,6 @@ Flying eye:
 
 `Art`:
 
-* Bone
+* Herbs
 
-`Art`:
+`Art`:![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/arsenal/icons/consumables/rpg_icons_133.png)

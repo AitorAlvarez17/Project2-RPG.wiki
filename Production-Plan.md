@@ -39,9 +39,6 @@ Our production plan is based On each assignment's dates and deliveries. We went 
 | 11: Website and presentation tasks  | 5th June       |            |
 
 #### Risk and contingency list
-After some meetings on our team, we conclude that there are some topics that could delay the planning method we have planned.
-
-#### Risk and contingency list
 
 After some meetings on our team, we conclude that there are some topics that could delay the planning method we have planned.
 

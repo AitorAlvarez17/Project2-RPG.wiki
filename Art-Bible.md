@@ -128,7 +128,7 @@ Slime:
 
 ### Weapons and armors
 * Slingshot
-`Art`: 
+`Art`:![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/arsenal/icons/slingshots/rpg_icons_141.png)
 * Sword
 `Art:`
 * Scepter

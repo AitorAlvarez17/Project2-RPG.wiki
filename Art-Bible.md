@@ -37,7 +37,7 @@ _She wakes up in the middle of the forest without remembering nothing, her perso
 _evolves within the game, from the point where she doesn’t know nothing to the final point _
 _where she remembers his role as a villain_
 
-`Sprite:`
+> `Sprite:`
 
 **Tyhma - Companion**
 
@@ -49,7 +49,7 @@ _Story Synopsis:_
 _He is a classic secondary character, citizen of Pueblo Lavanda he is the one that wakes up Jesus _
 _and as a result of it he stays in the loop with him._
 
-`Sprite`:
+> `Sprite`:
 
 ## NPCS
 
@@ -67,7 +67,7 @@ _Story Synopsis:_
 _Mid-aged man with a huge mental disorder, he has everything scattered by the forge, _
 _everybody in the village thinks he has lost his mind but he’s an absolute genius blacksmithing_
 
-`Sprite:`
+> `Sprite:`
 
 **Pomo - Inkeeper**
 
@@ -79,7 +79,7 @@ _Story Synopsis:_
 _Old woman with a long-life experience, she introduces us the first quest and she’s one of the_
 _founders of Pueblo Lavanda, she is well recognized in the village as she was a former major._
 
-`Sprite:`
+> `Sprite:`
 
 **Kuolema - Reaper**
 
@@ -90,7 +90,7 @@ _Story Synopsis:_
 _Representation of death in hearth, shown as a tall man with a great sickle, he lives outside the_
 _cemetery because he is tired of the souls that have been bothering him for centuries._
 
-`Sprite:`
+> `Sprite:`
 
 ## Secondary NPCs
 
@@ -101,15 +101,14 @@ _cemetery because he is tired of the souls that have been bothering him for cent
 * Customer 3:She’s an explorer that is taking a break from his journey.
 > `Sprite:`
 
-Woodcutter:He’s just going everyday to the forest to search for wood to sell.
-`Sprite:`
-Tailor:Weaves using the same web as the spiders of the forest (possible mission
-`Sprite:`
-Thief:She’s just trying to rob in the graves, searching for money or valuable items
-`Sprite:`
-Village guardian:As the forest is so dangerous, he is responsible of keeping the town 
-safe.
-`Sprite:`
+* Woodcutter:He’s just going everyday to the forest to search for wood to sell.
+> `Sprite:`
+* Tailor:Weaves using the same web as the spiders of the forest (possible mission
+> `Sprite:`
+* Thief:She’s just trying to rob in the graves, searching for money or valuable items
+> `Sprite:`
+* Village guardian:As the forest is so dangerous, he is responsible of keeping the town safe.
+> `Sprite:`
 
 ##Enemies
 

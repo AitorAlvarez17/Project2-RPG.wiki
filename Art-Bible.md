@@ -112,6 +112,13 @@ _cemetery because he is tired of the souls that have been bothering him for cent
 
 ## Enemies
 
+Enemy 1:
+* Concept Art:
+> `Sprite:`
+Enemy 2:
+* Concept Art:
+> `Sprite:`
+
 ## Objects
 
 ### Weapons and armors

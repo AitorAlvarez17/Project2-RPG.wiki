@@ -16,7 +16,7 @@ We are 7 members on our team. A group of people with a lot of ideas and desire t
 ## Index
 Here you can find a brief index with the links to the pages of our wiki.
 
-1. [GDD](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Tech-Design-Document)
+1. [GDD](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Game-Design-Document)
 2. [TDD](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Tech-Design-Document)
 3. [PRODUCTION PLAN](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Production-Plan)
 4. [GUI DESIGN DOCUMENT](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Gui-Design-Document)

@@ -39,4 +39,29 @@ Our production plan is based On each assignment's dates and deliveries. We went 
 | 11: Website and presentation tasks  | 5th June       |            |
 
 #### Risk and contingency list
+After some meetings on our team, we conclude that there are some topics that could delay the planning method we have planned.
+
+#### Risk and contingency list
+
+After some meetings on our team, we conclude that there are some topics that could delay the planning method we have planned.
+
+| 1        | 2    | 3      | 4    | 5         |
+| -------- | ---- | ------ | ---- | --------- |
+| Very Low | Low  | Medium | High | Very High |
+
+So based on this rating system, we will proceed to list the topics that could delay our planning method.
+
+| Topic                                        | Rating |
+| -------------------------------------------- | :----: |
+| Party IA Issues                              |   3    |
+| Balancing the Game                           |   5    |
+| Final Gameplay Animation                     |   1    |
+| Enemies not Working Correctly                |   1    |
+| NPC System Bugs                              |   3    |
+| Mission System Troubles                      |   3    |
+| Sprints not completed according to the dates |   5    |
+| Puzzles Issues                               |   1    |
+| General Game Design Correlation              |   3    |
+| Member has Covid-19 or other illness...      |   5    |
+
 

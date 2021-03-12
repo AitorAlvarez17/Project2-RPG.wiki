@@ -1,6 +1,8 @@
 In this document we will explain the different audio related aspects of the game. It contains information about the basis of our audio orientation, the music and sound effects key points, technology limitations and the naming conventions rules.
 # Content
 * [Audio Pillars](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Audio-Bible#audio-pillars)
+* [Technology](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Audio-Bible#technology)
+* [Naming Conventions](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Audio-Bible#naming-conventions)
 * [Music](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Audio-Bible#music)
 * [Sound Effects](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Audio-Bible#sound-effects)
 ***
@@ -10,6 +12,24 @@ In this document we will explain the different audio related aspects of the game
 Dynamic
 
 Situational
+
+# Technology
+**Platform:** PC
+
+**File Format:** we will be using .wav format for the sound effects and .ogg for the soundtracks.
+
+**Data Budget:** this game won’t have any limitation on the weight of the sounds.
+
+**Middleware:** to cut and edit the audio we will use Logic (Mac) and Abbleton (Windows).
+
+# Naming Conventions
+**Music:** zone_situation.wav
+
+    Ex: forest_fight, sewers_main.wav
+
+**Sound effects:** entity/action_sfxname_(subcategory).ogg
+
+    Ex: player_levelUp.ogg, action_talk.ogg, action_attack_bow.ogg
 
 # Music
 **Style:** 

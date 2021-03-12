@@ -12,7 +12,7 @@ Every location in the world is viewed through a topdown 2D orthographic tile bas
 
 ## Heads Up Display (HUD)
 
-There will be some information popping on the screen while we're playing in order to store some visual information as dialogues. The dialogues will appear in a box as we define in the GUI document, as we have limited art resources we got some references to base the game on.
+As you can read on the GUI Dessign document the only hud than will be displayed will be the minimap and the dialogue in case it is necessary, here you can see the artistic view of them.
 
 ![pausemenu_screen](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/hud/dialogue.png)
 

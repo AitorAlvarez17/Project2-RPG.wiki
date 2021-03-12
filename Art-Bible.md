@@ -10,7 +10,9 @@ The world style of our game is a classic look alike 8 bit RPG. The overall feel 
 
 Every location in the world is viewed through a topdown 2D orthographic tile based view. All the map is designed to give the player the feeling of a real RPG world. 
 
-## Loading Screens and Display
+## Heads Up Display (HUD)
+
+There will be some information popping on the screen while we're playing in order to store some visual information.
 
 # Character and Enemies
 

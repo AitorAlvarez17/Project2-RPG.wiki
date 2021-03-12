@@ -67,6 +67,8 @@ _Story Synopsis_
 _Mid-aged man with a huge mental disorder, he has everything scattered by the forge, _
 _everybody in the village thinks he has lost his mind but he’s an absolute genius blacksmithing_
 
+`Art:`
+
 **Pomo - Inkeeper**
 
 Serious woman with a strong personality, widely respected because of his common sense, 
@@ -77,6 +79,8 @@ _Story Synopsis_
 _Old woman with a long-life experience, she introduces us the first quest and she’s one of the_
 _founders of Pueblo Lavanda, she is well recognized in the village as she was a former major._
 
+`Art:`
+
 **Kuolema - Reaper**
 
 Tall man, he is serious and formal, always speaks in a formal register, he will say the same to 
@@ -85,3 +89,5 @@ you unless you get his attention.
 _Story Synopsis_
 _Representation of death in hearth, shown as a tall man with a great sickle, he lives outside the_
 _cemetery because he is tired of the souls that have been bothering him for centuries._
+
+`Art:`

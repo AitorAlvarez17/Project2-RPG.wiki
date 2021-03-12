@@ -92,14 +92,14 @@ _cemetery because he is tired of the souls that have been bothering him for cent
 
 `Sprite:`
 
-##Secondary NPCs
+## Secondary NPCs
 
-Customer 1:Drunk young man, outgoing and jerking all the time.
-`Sprite:`
-Customer 2:Friend of Customer 1, he’s just annoyed of his friend.
-`Sprite:`
-Customer 3:She’s an explorer that is taking a break from his journey.
-`Sprite:`
+* Customer 1:Drunk young man, outgoing and jerking all the time.
+> `Sprite:`
+* Customer 2:Friend of Customer 1, he’s just annoyed of his friend.
+> `Sprite:`
+* Customer 3:She’s an explorer that is taking a break from his journey.
+> `Sprite:`
 
 Woodcutter:He’s just going everyday to the forest to search for wood to sell.
 `Sprite:`

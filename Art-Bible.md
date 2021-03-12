@@ -36,11 +36,22 @@ the first quest she stays in the first stage, as she rescues his mate, she black
 and starts the second stage, where she starts getting powerful and rising up his sense of 
 tyranny.
 
+_Story Synopsis:_
+_She wakes up in the middle of the forest without remembering nothing, her personality _
+_evolves within the game, from the point where she doesn’t know nothing to the final point _
+_where she remembers his role as a villain_
+
 **Tyhma - Companion**
 
 Calmed character, without great abilities to fight but with a lot of courage, it’s a more static 
 character than Jesus, without great influences during the history as he is not able to do great 
 things.
+
+_Story Synopsis_
+_He is a classic secondary character, citizen of Pueblo Lavanda he is the one that wakes up Jesus _
+_and as a result of it he stays in the loop with him._
+
+## NPCS
 
 **Hullu - Blacksmith**
 
@@ -52,15 +63,25 @@ Alternate personality:
 Absolute mad lad, he just screams about his new creations, hyperactive man with some crazy 
 energy, in this stage is where he wants to explain you everything about his products.
 
+_Story Synopsis_
+_Mid-aged man with a huge mental disorder, he has everything scattered by the forge, _
+_everybody in the village thinks he has lost his mind but he’s an absolute genius blacksmithing_
+
 **Pomo - Inkeeper**
 
 Serious woman with a strong personality, widely respected because of his common sense, 
 intelligence and sense of justice, she is introvert, a woman of few words. As we don’t know 
 really if it is a “shell” or if she’s really like that.
 
+_Story Synopsis_
+_Old woman with a long-life experience, she introduces us the first quest and she’s one of the_
+_founders of Pueblo Lavanda, she is well recognized in the village as she was a former major._
+
 **Kuolema - Reaper**
 
 Tall man, he is serious and formal, always speaks in a formal register, he will say the same to 
 you unless you get his attention.
 
-## NPCS
+_Story Synopsis_
+_Representation of death in hearth, shown as a tall man with a great sickle, he lives outside the_
+_cemetery because he is tired of the souls that have been bothering him for centuries._

@@ -130,40 +130,40 @@ Flying eye:
 ### Weapons and armors
 * Slingshot
 
-`Art`:![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/arsenal/icons/slingshots/rpg_icons_141.png)
+> `Art`:![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/arsenal/icons/slingshots/rpg_icons_141.png)
 * Sword
 
-`Art:`:![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/arsenal/icons/swords/rpg_icons_25.png)
+> `Art:`:![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/arsenal/icons/swords/rpg_icons_25.png)
 * Scepter
 
-`Art:`![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/arsenal/icons/staffs/rpg_icons_70.png)
+> `Art:`![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/arsenal/icons/staffs/rpg_icons_70.png)
 * Helmet
 
-`Art`:
+> `Art`:
 * Chest
 
-`Art`:
+> `Art`:
 * Pants
 
-`Art`:
+> `Art`:
 * Boots
 
-`Art`:
+> `Art`:
 
 ***
 
 * Health Potion
 
-`Art`:![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/arsenal/icons/consumables/rpg_icons_129.png)
+> `Art`:![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/arsenal/icons/consumables/rpg_icons_129.png)
 
 * Mana Potion
 
-`Art`:![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/arsenal/icons/consumables/rpg_icons_130.png)
+> `Art`:![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/arsenal/icons/consumables/rpg_icons_130.png)
 
 * Spider Web
 
-`Art`:
+> `Art`:
 
 * Herbs
 
-`Art`:![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/arsenal/icons/consumables/rpg_icons_133.png)
+> `Art`:![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/arsenal/icons/consumables/rpg_icons_133.png)

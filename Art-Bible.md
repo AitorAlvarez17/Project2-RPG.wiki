@@ -122,7 +122,7 @@ Skeleton:
 
 Flying eye:
 * Concept Art:
-> `Sprite:`![slime](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/monsters/Flying/Idle.png)
+> `Sprite:`![slime](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/monsters/Flying/Flight.png)
 
 ## Objects
 

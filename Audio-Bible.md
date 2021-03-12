@@ -62,19 +62,19 @@ Situational
 **Sound Palette**
 Music | Situation
 ------------ | -------------
-[forest_start.wav](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Output/Assets/Audio/Music/forest_battle.wav) | Played during the first conversation between characters, when our character wakes up.
-forest_main.wav | Played while the player is inside the forest.
-forest_battle.wav | Played during battles inside the forest.
-town_main.wav | Played while the player is inside the town.
-town_house.wav | Played while the player is inside NPC houses inside the town.
-town_blacksmith.wav | Played while the player is inside the blacksmith inside the town.
-town_tavern.wav | Played while the player is inside the tavern inside the town.
+[forest_start.wav](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Output/Assets/Audio/Music/forest_start.wav) | Played during the first conversation between characters, when our character wakes up.
+[forest_main.wav](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Output/Assets/Audio/Music/forest_main.wav) | Played while the player is inside the forest.
+[forest_battle.wav](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Output/Assets/Audio/Music/forest_battle.wav) | Played during battles inside the forest.
+[town_main.wav](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Output/Assets/Audio/Music/town_main.wav) | Played while the player is inside the town.
+[town_house.wav](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Output/Assets/Audio/Music/town_house.wav) | Played while the player is inside NPC houses inside the town.
+[town_blacksmith.wav](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Output/Assets/Audio/Music/town_blacksmith.wav) | Played while the player is inside the blacksmith inside the town.
+[town_tavern.wav](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Output/Assets/Audio/Music/town_tavern.wav) | Played while the player is inside the tavern inside the town.
 graveyard_main.wav | Played while the player is inside the graveyard.
-graveyard_battle.wav | Played during battles inside the graveyard.
-sewers_main.wav | Played while the player is inside the sewers.
-sewers_battle.wav | Played during battles inside the sewers.
-sewers_boss.wav | Played during the boss fight inside the sewers.
-sewers_bad.wav | Played when the player finds out who they really are.
+[graveyard_battle.wav](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Output/Assets/Audio/Music/graveyard_battle.wav) | Played during battles inside the graveyard.
+[sewers_main.wav](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Output/Assets/Audio/Music/sewers_main.wav) | Played while the player is inside the sewers.
+[sewers_battle.wav](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Output/Assets/Audio/Music/sewers_battle.wav) | Played during battles inside the sewers.
+[sewers_boss.wav](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Output/Assets/Audio/Music/sewers_boss.wav) | Played during the boss fight inside the sewers.
+[sewers_bad.wav](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Output/Assets/Audio/Music/sewers_bad.wav) | Played when the player finds out who they really are.
 
 # Sound Effects
 **Ambience:** no ambience sounds will be needed due to the fact that music will be playing all the time.

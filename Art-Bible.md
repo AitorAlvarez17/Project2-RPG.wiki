@@ -113,3 +113,28 @@ _cemetery because he is tired of the souls that have been bothering him for cent
 ## Enemies
 
 ## Objects
+
+### Weapons and armors
+* Slingshot
+`Art`:
+* Sword
+`Art:`
+* Scepter
+`Art:`
+
+***
+
+* Helmet
+`Art`:
+* Chest
+`Art`:
+* Pants
+`Art`:
+* Boots
+`Art`:
+* Potion
+`Art`:
+* Spider Web
+`Art`:
+* Bone
+`Art`:

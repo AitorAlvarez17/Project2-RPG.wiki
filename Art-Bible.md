@@ -130,9 +130,9 @@ Slime:
 * Slingshot
 `Art`:![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/arsenal/icons/slingshots/rpg_icons_141.png)
 * Sword
-`Art:`
+`Art:`:![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/arsenal/icons/swords/rpg_icons_25.png)
 * Scepter
-`Art:`
+`Art:`![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/arsenal/icons/staffs/rpg_icons_70.png)
 * Helmet
 `Art`:
 * Chest

@@ -128,7 +128,7 @@ Slime:
 
 ### Weapons and armors
 * Slingshot
-`Art`:
+`Art`: 
 * Sword
 `Art:`
 * Scepter

@@ -1,5 +1,7 @@
 # Production Plan
 
+Our production plan is based On each assignment's dates and deliveries. We went through every delivery and separated the sprints in weeks, each one with a meeting where we will check the results of each one. In order to do the job easier and cleaner, we implemented a whole notion system with every requirement for each delivery separated in tickets in order for us to have a clear view of the progress of the project.
+
 #### Calendar
 
 
@@ -22,7 +24,7 @@
 
 #### Record of the meetings and each Sprint
 
-| Sprint #                            | Predicted time | Real time  |
+| Sprint #                            | Predicted time | Real-time  |
 | ----------------------------------- | -------------- | ---------- |
 | 1: Story design and calendarization | 6th March      | 6th March  |
 | 2: Project wiki creation            | 12th March     | 12th March |

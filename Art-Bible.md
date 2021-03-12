@@ -93,14 +93,14 @@ _cemetery because he is tired of the souls that have been bothering him for cent
 ## Secondary NPCs
 
 * Customer 1: Drunk young man, outgoing and jerking all the time.
-> `Sprite:`![tyhma](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/npcs/Refugee 1.png)
+> `Sprite:`![tyhma](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/npcs/Refugee1.png)
 * Customer 2: Friend of Customer 1, he’s just annoyed of his friend.
-> `Sprite:`![tyhma](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/npcs/Refugee 2.png)
+> `Sprite:`![tyhma](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/npcs/Refugee2.png)
 * Customer 3: She’s an explorer that is taking a break from his journey.
-> `Sprite:`![tyhma](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/npcs/Refugee 3.png)
+> `Sprite:`![tyhma](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/npcs/Refugee3.png)
 
 * Woodcutter: He’s just going everyday to the forest to search for wood to sell.
-> `Sprite:`![tyhma](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/npcs/Refugee 4.png)
+> `Sprite:`![tyhma](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/npcs/Refugee4.png)
 * Tailor: Weaves using the same web as the spiders of the forest.
 > `Sprite:`![tyhma](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/npcs/tailor.png)
 * Thief: She’s just trying to rob in the graves, searching for money or valuable items

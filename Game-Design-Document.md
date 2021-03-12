@@ -6,3 +6,27 @@
 - **Choice**: Depending on the choices that the players make, the story evolves one way or another.
 Puzzle solving: There are a total of three puzzles throughout the game and they are an intellectual challenge to the player, since the solution is not provided in the game.
 - **Exploring**: There are items scattered around the map and players can only find them if they explore outside of the quests.
+## Controls & Gameplay features
+- The objective of this game is to break the loop, and players can do so by writing in the diary right after discovering the truth and before losing the memory again. This way, next time they lose the memory they know exactly what their purpose  is without having to repeat the loop and risking losing the memory again.
+- The game has turn-based combats, which involve the main character’s party (main character + second hand) and the monster they are battling against.
+- The type of attacks the player uses depends on the class of its character. There are three classes: wizard, warrior and archer, which players choose at the beginning of the first battle. In case of being a wizard,  the attack is magic spells. If the player chooses a warrior, the attack is done with any melee weapon. If the character is an archer, the attack is done with any distance weapon.
+- All enemies have a certain level which is displayed on top of them. Players can only fight a monster with either the same or less level than themselves.
+- To level up, players must either fight enemies, finish quests or buy better gear. In order to achieve the next level players must obtain 100 experience points. The greater the level of difference between the player and the defeated enemy, the more the experience points obtained.
+- At the beginning of every loop, the only way to gain money is by finishing the first quest, but once players finish said quest, they unlock the ability to obtain money by killing enemies, which they can use to buy new things at the smithy.
+- Players have a health bar, which decreases when battling. Once the health reaches zero, there are two possible options: if they are doing a quest they will need to start it over, if they are exploring on their own they will get teleported to the beginning of the area they are (woods, town, cementery or sewers).
+- To gain more hp without having to die, players can either go to the inn and buy a drink or explore to try and find an hp potion.
+
+Mouse and keyboard controls:
+- **w:** to move forward
+- **s:** to move backwards
+- **d:** to turn right
+- **a:** to turn left
+- **esc:** to open the pause menu
+- **e:** to interact
+- **tab/i:** to open the character menu
+
+Gamepad controls:
+- **left thumbstick:** to move around
+- **start:** to open the pause menu
+- **x/a:** to interact
+- **left arrow:** to open the character menu

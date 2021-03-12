@@ -62,7 +62,7 @@ Situational
 **Sound Palette**
 Music | Situation
 ------------ | -------------
-forest_start.wav | Played during the first conversation between characters, when our character wakes up.
+[forest_start.wav](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Output/Assets/Audio/Music/forest_battle.wav) | Played during the first conversation between characters, when our character wakes up.
 forest_main.wav | Played while the player is inside the forest.
 forest_battle.wav | Played during battles inside the forest.
 town_main.wav | Played while the player is inside the town.

@@ -35,7 +35,7 @@ _She wakes up in the middle of the forest without remembering nothing, her perso
 _evolves within the game, from the point where she doesn’t know nothing to the final point _
 _where she remembers his role as a villain_
 
-> `Sprite:`
+> `Sprite:`![toisto](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/npcs/2.png)
 
 **Tyhma - Companion**
 
@@ -47,7 +47,7 @@ _Story Synopsis:_
 _He is a classic secondary character, citizen of Pueblo Lavanda he is the one that wakes up Jesus _
 _and as a result of it he stays in the loop with him._
 
-> `Sprite`:
+> `Sprite:`![tyhma](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/npcs/3.png)
 
 ## NPCS
 
@@ -65,7 +65,7 @@ _Story Synopsis:_
 _Mid-aged man with a huge mental disorder, he has everything scattered by the forge, _
 _everybody in the village thinks he has lost his mind but he’s an absolute genius blacksmithing_
 
-> `Sprite:`
+> `Sprite:`![tyhma](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/npcs/4.png)
 
 **Pomo - Inkeeper**
 
@@ -77,7 +77,7 @@ _Story Synopsis:_
 _Old woman with a long-life experience, she introduces us the first quest and she’s one of the_
 _founders of Pueblo Lavanda, she is well recognized in the village as she was a former major._
 
-> `Sprite:`
+> `Sprite:`![tyhma](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/npcs/5.png)
 
 **Kuolema - Reaper**
 
@@ -88,7 +88,7 @@ _Story Synopsis:_
 _Representation of death in hearth, shown as a tall man with a great sickle, he lives outside the_
 _cemetery because he is tired of the souls that have been bothering him for centuries._
 
-> `Sprite:`
+> `Sprite:`![tyhma](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/npcs/6.png)
 
 ## Secondary NPCs
 

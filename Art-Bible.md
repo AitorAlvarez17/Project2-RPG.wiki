@@ -8,6 +8,8 @@ The world style of our game is a classic look alike 8 bit RPG. The overall feel 
 
 ## Settings
 
+Every location in the world is viewed through a topdown 2D orthographic tile based view. All the map is designed to give the player the feeling of a real RPG world. 
+
 ## Loading Screens and Display
 
 # Character and Enemies

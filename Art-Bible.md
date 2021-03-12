@@ -118,11 +118,11 @@ Goblin:
 
 Skeleton:
 * Concept Art:
-> `Sprite:`
+> `Sprite:`![skeleton](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/monsters/Skeleton/Idle.png)
 
-Slime:
+Flying eye:
 * Concept Art:
-> `Sprite:`
+> `Sprite:`![slime](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/monsters/Flying/Idle.png)
 
 ## Objects
 

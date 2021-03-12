@@ -12,7 +12,8 @@ Every location in the world is viewed through a topdown 2D orthographic tile bas
 
 ## Heads Up Display (HUD)
 
-There will be some information popping on the screen while we're playing in order to store some visual information.
+There will be some information popping on the screen while we're playing in order to store some visual information as dialogues.
+
 
 # Character and Enemies
 

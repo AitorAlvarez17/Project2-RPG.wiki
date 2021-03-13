@@ -1,4 +1,3 @@
-# QA WORKFLOW
 
 For the development of our Second project, we have decided two maintain the quality and stability of the product over-focusing too much on specific aspects without having a clear MVP in development.
 Because of this, we came up with two main QA processes in order as well as a Comparing system integrated with Notion, a platform that we are using as a hub for all the follow-up, organization, and development of the game.

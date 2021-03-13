@@ -1,3 +1,5 @@
+This document contains technical specifications for the project. All developers must follow the guidelines exposed in this document in order to ensure consistency in the development process.
+
 #### Hardware baseline:
 - CPU: Intel® Core™ i3 Processor
 - GPU: Intel® HD Graphics

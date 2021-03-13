@@ -165,8 +165,12 @@ Flying eye:
 
 * Wood
 
-> `Art`:
+> `Art`:![hat](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/objects/wood.png)
 
 * Herbs
 
 > `Art`:![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/arsenal/icons/consumables/rpg_icons_133.png)
+
+* Skull
+
+> `Art`:![hat](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/objects/skull.png)

@@ -10,7 +10,7 @@ We are 7 members on our team. A group of people with a lot of ideas and a desire
 * Irene Hernandez - {ROL} - [@ihedud](https://github.com/ihedud)
 * Paula Hitz - {ROL} - [@paulahitz8](https://github.com/paulahitz8)
 * Eduard Minguell- Design - [@Eduardiko](https://github.com/Eduardiko)
-* Andres Sanchez - {UI} - [@andreusama](https://github.com/andreusama)
+* Andres Sanchez - UI - [@andreusama](https://github.com/andreusama)
 * Telmo Beroiz - {ROL} - [@Telmiyo](https://github.com/Telmiyo)
 
 ## Index

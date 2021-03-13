@@ -18,6 +18,8 @@ The QA workflow will be divided into three main milestones:
 ### Pre-Production Workflow
 
 ### Alpha Workflow
+This workflow will be centered mostly on the UI and artistic part of the game because this delivery requires mostly Audio, UI, and artistic improvements.
+Because of this, we will 
 
 ### Gold Workflow
 
@@ -30,7 +32,7 @@ We will also allow and foment people to download our GitHub repository and to se
 
 ## Bug properties
 Each bug will have the same properties as the notion tickets we will be using. They have two main properties: importance and status.
-This importance property measures how quickly do we need to fix the bug. It will be separated between Low priority, medium priority and high priority(represented by an IMPORTANT sign in front).
+This "importance" property measures how quickly do we need to fix the bug. It will be separated between Low priority, medium priority, and high priority(represented by an IMPORTANT sign in front).
 The status property will indicate if the bus has been fixed if it's been fixed on if no one has taken the ticket to fix it. So it will have three options, not started, WIP(work in progress), and completed.
 
 Pon una foto aqui.

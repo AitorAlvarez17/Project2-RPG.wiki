@@ -36,7 +36,9 @@ Each bug will have the same properties as the notion tickets we will be using. T
 This "importance" property measures how quickly do we need to fix the bug. It will be separated between Low priority, medium priority, and high priority(represented by an IMPORTANT sign in front).
 The status property will indicate if the bus has been fixed if it's been fixed on if no one has taken the ticket to fix it. So it will have three options, not started, WIP(work in progress), and completed.
 
-Pon una foto aqui.
+![Notion distribution](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Screenshots/Bug%20fixing.PNG)
+
+![Bug](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Screenshots/Bug%20fixing%202.PNG)
 
 ## Process for quality testing
 

@@ -111,19 +111,16 @@ _cemetery because he is tired of the souls that have been bothering him for cent
 ## Enemies
 
 Goblin:
-* Concept Art:
-> `Sprite:`
+* In-Battle Art:
 ![goblin](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/monsters/Goblin/Idle.png)
 
 Skeleton:
-* Concept Art:
-> `Sprite:`
+* In-Battle Art:
 ![skeleton](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/monsters/Skeleton/Idle.png)
 
-Flying eye:
-* Concept Art:
-> `Sprite:`
-![slime](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/monsters/Flying/Flight.png)
+Sewers Monster:
+* In-Battle Art:
+![slime](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/monsters/SawersMonsters/18.png)
 
 ## Objects
 

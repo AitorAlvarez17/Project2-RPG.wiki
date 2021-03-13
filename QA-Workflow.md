@@ -38,6 +38,7 @@ Pon una foto aqui.
 
 ## Process for quality testing
 
+Using The previous methods we will be able to
 
 
 

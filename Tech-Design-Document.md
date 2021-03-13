@@ -1,14 +1,14 @@
 #### Index
 
-- [Introduction]()
-- [Technical Goals]()
-- [Target Platform and Hardware]()
-- [Development Tools]()
-- [Performance Budget]()
-- [Coding Conventions]()
-- [External Libraries]()
-- [Build Delivery Method]()
-- [Version List]()
+- [Introduction](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Tech-Design-Document#introduction)
+- [Technical Goals](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Tech-Design-Document#technical-goals)
+- [Target Platform and Hardware](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Tech-Design-Document#target-platform-and-hardware)
+- [Development Tools](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Tech-Design-Document#development-tools)
+- [Performance Budget](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Tech-Design-Document#performance-budget)
+- [Coding Conventions](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Tech-Design-Document#coding-conventions)
+- [External Libraries](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Tech-Design-Document#external-libraries)
+- [Build Delivery Method](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Tech-Design-Document#build-delivery-method)
+- [Version List](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Tech-Design-Document#version-list)
 
 
 
@@ -59,7 +59,7 @@ The game will have the following performance specifications:
 
 #### Coding Conventions
 
-- [Coding conventions]()
+- [Coding conventions](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Code-Conventions)
 
 #### External libraries
 

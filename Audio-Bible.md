@@ -84,24 +84,23 @@ graveyard_main.wav | Played while the player is inside the graveyard.
 **Sound Palette:**
 Sound Effect | Situation
 ------------ | -------------
-player_footsteps_ground.ogg | Played when the player walks over ground.
-player_footsteps_stone.ogg | Played when the player walks over stone.
-player_xpgain.ogg | Played when the player gains XP points.
-player_lvlup.ogg | Played when the player gains a level.
-all_death.ogg | Played when a character dies.
-all_attack.ogg | Played when a character attacks.
-all_hit.ogg | Played when a character gets hit.
-action_interact.ogg | Played when the player interacts with an object or person.
-action_talk.ogg | Played when there is a dialogue between characters.
-action_equip_item.ogg | Played when the player equips an item.
-action_door.ogg | Played when a door opens.
-action_buy.ogg | Played when the player buys an item.
-action_sell.ogg | Played when the player sells an item.
-item_use.ogg | played when the player uses an item.
-item_potion.ogg | Played when the player uses a potion.
-menu_travel.ogg | Played when travelling through the menus.
-menu_interact.ogg | Played when interacting with anything from the menus.
-menu_back.ogg | Played when leaving from a menu.
-misc_branch_fall.ogg | Played when the tree branch falls.
-misc_puzzle.ogg | Played when a puzzle is completed.
+[player_footsteps_ground.ogg](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Output/Assets/Audio/Fx/player_footsteps_ground.ogg) | Played when the player walks over ground.
+[player_footsteps_stone.ogg](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Output/Assets/Audio/Fx/player_footsteps_stone.ogg) | Played when the player walks over stone.
+[player_xpgain.ogg](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Output/Assets/Audio/Fx/player_xpgain.ogg) | Played when the player gains XP points.
+[player_lvlup.ogg](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Output/Assets/Audio/Fx/player_lvlup.ogg) | Played when the player gains a level.
+[all_death.ogg](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Output/Assets/Audio/Fx/all_death.ogg) | Played when a character dies.
+[all_attack.ogg](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Output/Assets/Audio/Fx/all_attack.ogg) | Played when a character attacks.
+[action_interact.ogg](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Output/Assets/Audio/Fx/action_interact.ogg) | Played when the player interacts with an object or person.
+[action_talk.ogg](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Output/Assets/Audio/Fx/action_talk.ogg) | Played when there is a dialogue between characters.
+[action_equip_item.ogg](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Output/Assets/Audio/Fx/action_equip_item.ogg) | Played when the player equips an item.
+[action_door.ogg](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Output/Assets/Audio/Fx/action_door.ogg) | Played when a door opens.
+[action_buy.ogg](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Output/Assets/Audio/Fx/action_buy.ogg) | Played when the player buys an item.
+[action_sell.ogg](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Output/Assets/Audio/Fx/action_sell.ogg) | Played when the player sells an item.
+[item_use.ogg](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Output/Assets/Audio/Fx/item_use.ogg) | played when the player uses an item.
+[item_potion.ogg](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Output/Assets/Audio/Fx/item_potion.ogg) | Played when the player uses a potion.
+[menu_travel.ogg](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Output/Assets/Audio/Fx/menu_travel.ogg) | Played when travelling through the menus.
+[menu_interact.ogg](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Output/Assets/Audio/Fx/menu_interact.ogg) | Played when interacting with anything from the menus.
+[menu_back.ogg](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Output/Assets/Audio/Fx/menu_back.ogg) | Played when leaving from a menu.
+[misc_branch_fall.ogg](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Output/Assets/Audio/Fx/misc_branch_fall.ogg) | Played when the tree branch falls.
+[misc_puzzle.ogg](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Output/Assets/Audio/Fx/misc_puzzle.ogg) | Played when a puzzle is completed.
 

@@ -1,10 +1,10 @@
-# Title Template
-We present {title} from FM Studios, a group of exciting students working on a university subject at Bachelor's degrees in Video Game Design and Development(CITM) in Barcelona. We aim to develop a turn-based RPG game where the player can choose a class with unique abilities, fight in epic battles with a party, immerse on an individual adventure with missions, fight monsters in the undercity dungeons & much more things!
+# UnderEvil
+We present UnderEvil from FM Studios, a group of exciting students working on a university subject at Bachelor's degrees in Video Game Design and Development(CITM) in Barcelona. We aim to develop a turn-based RPG game where the player can choose a class with unique abilities, fight in epic battles with a party, immerse on an individual adventure with missions, fight monsters in the undercity dungeons & much more things!
 
 ## Screenshot 
 
 ## Behind FM Studios
-We are 7 members on our team. A group of people with a lot of ideas and desire to create an enjoyable game!
+We are 7 members on our team. A group of people with a lot of ideas and a desire to create an enjoyable game!
 * Aitor Álvarez - Team Leader - [@AitorAlvarez17](https://github.com/AitorAlvarez17)
 * Oscar Cuatrecasas - {ROL} - [@oca99](https://github.com/OCA99)
 * Irene Hernandez - {ROL} - [@ihedud](https://github.com/ihedud)

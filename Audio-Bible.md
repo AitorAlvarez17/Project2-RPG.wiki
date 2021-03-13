@@ -25,7 +25,7 @@ Situational
 # Naming Conventions
 **Music:** zone_situation.wav
 
-    Ex: forest_fight, sewers_main.wav
+    Ex: forest_fight.wav, sewers_main.wav
 
 **Sound effects:** entity/action_sfxname_(subcategory).ogg
 

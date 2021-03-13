@@ -1,11 +1,11 @@
 # Content
-* [UI Design Document](https://github.com/AitorAlvarez17/Project2-RPG/wiki/UI-Design-Document#gui-design-document)
+* [GUI Design Document](https://github.com/AitorAlvarez17/Project2-RPG/wiki/UI-Design-Document#gui-design-document)
 * [Menus and HUD](https://github.com/AitorAlvarez17/Project2-RPG/wiki/UI-Design-Document#menus-and-hud)
 * [Flowcharts](https://github.com/AitorAlvarez17/Project2-RPG/wiki/UI-Design-Document#flowcharts)
 * [Sprites](https://github.com/AitorAlvarez17/Project2-RPG/wiki/UI-Design-Document#sprites)
 
 
-# UI Design Document
+# GUI Design Document
 This document contains the explanation and examples of the user interface design. We are going to explain the different menus our game is going to contain as well as the HUD.
 
 # Menus and HUD

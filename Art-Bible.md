@@ -120,7 +120,14 @@ Skeleton:
 
 Sewers Monster:
 * In-Battle Art:
-![slime](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/monsters/SawersMonsters/18.png)
+![sewermonster](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/monsters/SawersMonsters/18.png)
+
+Fongus:
+* In-Battle Art:
+![fongus](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/monsters/SawersMonsters/30.png)
+![fongus](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/monsters/SawersMonsters/30b.png)
+![fongus](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/monsters/SawersMonsters/30bw.png)
+![fongus](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/monsters/SawersMonsters/30s.png)
 
 ## Objects
 

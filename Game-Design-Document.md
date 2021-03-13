@@ -30,7 +30,7 @@ Gamepad controls:
 - **x/a:** to interact
 - **left arrow:** to open the character menu
 
-## Solutions
+## Quests and puzzle solutions
 There are three puzzles in total in the game. The first one can be found at the cemetery and it opens the entrance to the sewers. In order to solve the puzzle, players must touch the graves of the cemetery in a certain order. In case that they touch the correct grave an affirmation sound effect will play, but if the grave is not the one the player is supposed to touch, a sound effect indicating that it is incorrect will play and the player will have to start over. After touching all the graves in the correct order, the entrance will open.
 
 ![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/gamedesigndocument/Puzzle1.PNG)

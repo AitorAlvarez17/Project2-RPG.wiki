@@ -24,10 +24,18 @@ The QA workflow will be divided into three main milestones:
 
 
 ## Software
+We will be using both Notion and Github to track all the bugs that will be found throughout the whole process.
+Notion allows us to create tickets internally in our already built-up system, allowing all of our team members to follow the same conventions when posting a new bug. And on the other hand, they will understand the already existing tickets created by the other members. Every few days a team member will try to fix as many bugs as they and after fixing each one they will mark that ticket as completed.
+
+We will also allow and foment people to download our GitHub repository and to send us the information about any bug or problem that they have found through the "Issues" section on GitHub. This will remain as our secondary measure for testing our game, as we as of now do not know if this page will give us enough information to discard Our notion page. Because of this, we think of it as an extra on top of the already established system.
 
 ## Bug properties
 
-## Proccess for quality testing
+Completed, not completed..... low, Medium
+
+## Process for quality testing
+
+
 
 
 

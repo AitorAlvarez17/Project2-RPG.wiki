@@ -130,28 +130,28 @@ Flying eye:
 ### Weapons and armors
 * Slingshot
 
-> `Art`:![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/arsenal/icons/slingshots/rpg_icons_141.png)
+> `Art`:![slingshot](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/arsenal/icons/slingshots/rpg_icons_141.png)
 * Sword
 
-> `Art:`:![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/arsenal/icons/swords/rpg_icons_25.png)
+> `Art:`:![Sword](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/arsenal/icons/swords/rpg_icons_25.png)
 * Scepter
 
-> `Art:`![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/arsenal/icons/staffs/rpg_icons_70.png)
+> `Art:`![Scepter](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/arsenal/icons/staffs/rpg_icons_70.png)
 * Helmet
 
-> `Art`:![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/objects/helmet.png)
+> `Art`:![Helmet](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/objects/helmet.png)
 * Chest
 
-> `Art`:![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/objects/chest.png)
+> `Art`:![Chest](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/objects/chest.png)
 * Gloves
 
-> `Art`:![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/objects/gloves.png)
+> `Art`:![Gloves](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/objects/gloves.png)
 * Boots
 
-> `Art`:![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/objects/boots.png)
+> `Art`:![Boots](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/objects/boots.png)
 * Wizard's hat
 
-> `Art`:![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/objects/hat.png)
+> `Art`:![hat](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/objects/hat.png)
 
 ***
 

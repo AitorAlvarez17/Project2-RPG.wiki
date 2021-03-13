@@ -1,5 +1,3 @@
-# Production Plan
-
 Our production plan is based On each assignment's dates and deliveries. We went through every delivery and separated the sprints in weeks, each one with a meeting where we will check the results of our work. In order to do the job easier and cleaner, we implemented a whole notion system with every requirement for each delivery separated into tickets that will help us have a clear view of the progress of the project.
 
 #### Calendar

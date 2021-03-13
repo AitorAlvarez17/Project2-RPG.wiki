@@ -12,6 +12,7 @@ if by any chance the team member is unable to fix that problem right away, and i
 In order to be able to have an overall quality in our product, we will carry out periodical "QA sessions" where some of the members will play specific scenarios searching for bugs and problems with the game. This process will be documented as well and posted on the notion page.
 
 ## QA production Workflow
+The main workflow that we are going to use throughout the process is combined with our production plan. We have decided on specific weeks for bug fixing for each assignment. We will compile as many bugs as we can through the previous weeks and if we were not able to solve them to that point, we will dedicate the remaining time just to solve them. 
 
 The QA workflow will be divided into three main milestones:
 

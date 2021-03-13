@@ -3,8 +3,7 @@
 - **Story**: This is a heavily story focused game. The whole development is built around the narrative.
 - **Combat**: The main mechanic of the game is combat. In order to level up and win money, the player must combat the different enemies that can be found throughout the entire map. 
 - **Mystery**: The main story of the game is a mystery to the characters and players so, by following certain quests, they are able to solve the mystery and finish the game.
-- **Choice**: Depending on the choices that the players make, the story evolves one way or another.
-Puzzle solving: There are a total of three puzzles throughout the game and they are an intellectual challenge to the player, since the solution is not provided in the game.
+- **Puzzle solving:** There are a total of three puzzles throughout the game and they are an intellectual challenge to the player, since the solution is not provided in the game.
 - **Exploring**: There are items scattered around the map and players can only find them if they explore outside of the quests.
 ## Controls & Gameplay features
 - The objective of this game is to break the loop, and players can do so by writing in the diary right after discovering the truth and before losing the memory again. This way, next time they lose the memory they know exactly what their purpose  is without having to repeat the loop and risking losing the memory again.
@@ -40,6 +39,6 @@ The second puzzle is located at the sewers, after the second hand is kidnapped b
 
 ![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/gamedesigndocument/Puzzle2.PNG)
 
-The third and final puzzle can be found once the loop has been broken and the player is trying to acquire the magic gem. The gem is embedded in a rock and in order to get it out players must decode a text. This text is written in a foreign language and a paper with our alphabet translated into the other language can be found on the floor. Players must grab said paper and use it to decrypt the message. Once written, the gem will pop out of the rock.
+The third and final puzzle can be found once the loop has been broken and the player is trying to acquire the magic gem. The gem is embedded in a rock and in order to get it out players must decode a text. This text is written in a foreign language and a paper with our alphabet translated into the other language can be found in the diary. Players must grab said paper and use it to decrypt the message. Once written, the gem will pop out of the rock.
 
 ![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/gamedesigndocument/Puzzle3.PNG)

@@ -30,8 +30,11 @@ Notion allows us to create tickets internally in our already built-up system, al
 We will also allow and foment people to download our GitHub repository and to send us the information about any bug or problem that they have found through the "Issues" section on GitHub. This will remain as our secondary measure for testing our game, as we as of now do not know if this page will give us enough information to discard Our notion page. Because of this, we think of it as an extra on top of the already established system.
 
 ## Bug properties
+Each bug will have the same properties as the notion tickets we will be using. They have two main properties: importance and status.
+This importance property measures how quickly do we need to fix the bug. It will be separated between Low priority, medium priority and high priority(represented by an IMPORTANT sign in front).
+The status property will indicate if the bus has been fixed if it's been fixed on if no one has taken the ticket to fix it. So it will have three options, not started, WIP(work in progress), and completed.
 
-Completed, not completed..... low, Medium
+Pon una foto aqui.
 
 ## Process for quality testing
 

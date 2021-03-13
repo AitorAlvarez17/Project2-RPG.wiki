@@ -11,3 +11,23 @@ if by any chance the team member is unable to fix that problem right away, and i
 
 ### Planned analysis
 In order to be able to have an overall quality in our product, we will carry out periodical "QA sessions" where some of the members will play specific scenarios searching for bugs and problems with the game. This process will be documented as well and posted on the notion page.
+
+## QA production Workflow
+
+The QA workflow will be divided into three main milestones:
+
+### Pre-Production Workflow
+
+### Alpha Workflow
+
+### Gold Workflow
+
+
+## Software
+
+## Bug properties
+
+## Proccess for quality testing
+
+
+

@@ -40,9 +40,8 @@ and starts the second stage, where she starts getting powerful and rising up his
 tyranny.
 
 _Story Synopsis:_
-_She wakes up in the middle of the forest without remembering nothing, her personality _
-_evolves within the game, from the point where she doesn’t know nothing to the final point _
-_where she remembers his role as a villain_
+
+She wakes up in the middle of the forest without remembering nothing, her personality evolves within the game, from the point where she doesn’t know nothing to the final point where she remembers her role as a villain.
 
 > `Sprite:`![toisto](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/npcs/2.png)
 
@@ -58,8 +57,7 @@ character than Jesus, without great influences during the history as he is not a
 things.
 
 _Story Synopsis:_
-_He is a classic secondary character, citizen of Pueblo Lavanda he is the one that wakes up Jesus _
-_and as a result of it he stays in the loop with him._
+He is a classic secondary character, citizen of Laventeli he is the one that wakes up Jesus and as a result of it he stays in the loop with him.
 
 > `Sprite:`![tyhma](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/npcs/3.png)
 
@@ -75,13 +73,13 @@ He has two personalities as we can identify them by his mood.
 First Personality:
 Lazy and bored man, without desire to live, as he shows apathetic to all that exists in this 
 world, he says that to be blacksmith you only have to hate your life.
+
 Alternate personality:
 Absolute mad lad, he just screams about his new creations, hyperactive man with some crazy 
 energy, in this stage is where he wants to explain you everything about his products.
 
 _Story Synopsis:_
-_Mid-aged man with a huge mental disorder, he has everything scattered by the forge, _
-_everybody in the village thinks he has lost his mind but he’s an absolute genius blacksmithing_
+Mid-aged man with a huge mental disorder, he has everything scattered by the forge, everybody in the village thinks he has lost his mind but he’s an absolute genius blacksmithing.
 
 > `Sprite:`![tyhma](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/npcs/4.png)
 
@@ -94,8 +92,7 @@ intelligence and sense of justice, she is introvert, a woman of few words. As we
 really if it is a “shell” or if she’s really like that.
 
 _Story Synopsis:_
-_Old woman with a long-life experience, she introduces us the first quest and she’s one of the_
-_founders of Pueblo Lavanda, she is well recognized in the village as she was a former major._
+Old woman with a long-life experience, she introduces us the first quest and she’s one of the founders of Laventeli, she is well recognized in the village as she was a former major.
 
 > `Sprite:`![tyhma](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/npcs/5.png)
 
@@ -107,8 +104,7 @@ Tall man, he is serious and formal, always speaks in a formal register, he will 
 you unless you get his attention.
 
 _Story Synopsis:_
-_Representation of death in hearth, shown as a tall man with a great sickle, he lives outside the_
-_cemetery because he is tired of the souls that have been bothering him for centuries._
+Representation of death in hearth, shown as a tall man with a great sickle, he lives outside the cemetery because he is tired of the souls that have been bothering him for centuries.
 
 > `Sprite:`![tyhma](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/npcs/6.png)
 

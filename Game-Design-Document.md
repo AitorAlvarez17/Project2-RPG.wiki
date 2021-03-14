@@ -1,6 +1,6 @@
 # Content
 * [Game Pillars](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Game-Design-Document#game-pillars)
-* [Narrative Structure]()
+* [Narrative Structure](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Game-Design-Document#narrative-structure)
 * [Controls & Gameplay Features](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Game-Design-Document#controls--gameplay-features)
 * [Quests](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Game-Design-Document#quests)
 * [Puzzles](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Game-Design-Document#puzzles)

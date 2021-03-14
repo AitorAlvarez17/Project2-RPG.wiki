@@ -77,6 +77,15 @@ This is the last main area, after completing the graveyard puzzle the player dis
 ![Map](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/gamedesigndocument/map_all.png)
 
 # Stats Definition
+## Characters stats
+
+| Character       | Life   | Attack |
+| --------------- | ------ | ------ |
+| Wizard Toisto   | 40 hp  | 60 ad  |
+| Warrior Toisto  | 60 hp  | 40 ad  |
+| Archer Toisto   | 50 hp  | 50 ad  |
+| Tyhma           | 50 hp  | 50 ad  |
+
 ## Characters abilities
 
 | Character       | Ability                | Ability description                                              | Stats  | Availability      |
@@ -88,7 +97,7 @@ This is the last main area, after completing the graveyard puzzle the player dis
 |                 | Indestructible Shield  | Decreases the next enemy attack                                  | -2 ad  | Every 3 turns     |
 |                 | Sublime Smite          | Hurts the enemy and decreases its life                           | -4 hp  | Every 3 turns     |
 | Archer Toisto   | Swift Shot             | Hurts the enemy and decreases its life                           | -2 hp  | Every turn        |
-|                 | Heart Struck           | Paralyzes the enemy during two turns                             |   -    | Every 10 turns    |
+|                 | Heart Struck           | Paralyzes the enemy during two turns                             |        | Every 10 turns    |
 |                 | Hawk's Eye             | Hurts the enemy and decreases its life                           | -4 hp  | Every 3 turns     |
 | Tyhma           | Paper Shot             | Hurts the enemy and decreases its life                           | -1 hp  | Every turn        |
 |                 | Stone Shot             | Hurts the enemy and decreases its life                           | -2 hp  | Every 3 turns     |

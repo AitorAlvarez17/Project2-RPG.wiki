@@ -11,7 +11,7 @@ Our production plan is based On each assignment's dates and deliveries. We went 
 # Calendar
 
 
-|            | Monday                                                       | Tuesday | Wednesday | Thursday | Friday                  | Saturday                                           | Sunday                                |
+| Week       | Monday                                                       | Tuesday | Wednesday | Thursday | Friday                  | Saturday                                           | Sunday                                |
 | :--------: | ------------------------------------------------------------ | ------- | :-------: | -------- | ----------------------- | -------------------------------------------------- | ------------------------------------- |
 | March 1st  | Meeting: Planning Sprint 1 - Story design and calendarization |         |           |          |                         | Meeting: Planning Sprint 2 - Project wiki creation |                                       |
 | March 8th  |                                                              |         |           |          | Meeting: Reviewing work |                                                    | Delivery assignment 1                 |

@@ -1,11 +1,16 @@
-In this document we will explain the different audio related aspects of the game. It contains information about the basis of our audio orientation, the music and sound effects key points, technology limitations and the naming conventions rules.
+
 # Content
+* [Introduction]()
 * [Audio Pillars](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Audio-Bible#audio-pillars)
 * [Technology](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Audio-Bible#technology)
 * [Naming Conventions](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Audio-Bible#naming-conventions)
 * [Music](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Audio-Bible#music)
 * [Sound Effects](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Audio-Bible#sound-effects)
 ***
+
+# Introduction
+In this document we will explain the different audio related aspects of the game. It contains information about the basis of our audio orientation, the music and sound effects key points, technology limitations and the naming conventions rules.
+
 # Audio Pillars
 8-Bit
 

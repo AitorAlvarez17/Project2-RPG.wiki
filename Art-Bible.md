@@ -22,7 +22,7 @@ Every location in the world is viewed through a topdown 2D orthographic tile bas
 
 As you can read on the wiki page about the GUI Design Document the only HUD that will be displayed will be the minimap and the dialogue in case it is necessary, here you can see the artistic view of them.
 
-![minimap](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/HUD/wikiImage.png)
+![minimap](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/HUD/wiki_image.png)
 
 
 # Character and Enemies
@@ -43,11 +43,11 @@ _Story Synopsis:_
 
 She wakes up in the middle of the forest without remembering nothing, her personality evolves within the game, from the point where she doesn’t know nothing to the final point where she remembers her role as a villain.
 
-> `Sprite:`![toisto](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/NPCs/2.png)
+> `Sprite:`![toisto](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/NPCs/toisto.png)
 
-> `Evil Sprite:`![eviletoisto](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/NPCs/evil2.png)
+> `Evil Sprite:`![eviletoisto](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/NPCs/toisto_evil.png)
 
-![moodboard](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/Moodboards/Toisto.png)
+![moodboard](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/Moodboards/toisto.png)
 
 
 **Tyhma - Companion**
@@ -59,11 +59,11 @@ things.
 _Story Synopsis:_
 He is a classic secondary character, citizen of Laventeli he is the one that wakes up Jesus and as a result of it he stays in the loop with him.
 
-> `Sprite:`![tyhma](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/NPCs/3.png)
+> `Sprite:`![tyhma](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/NPCs/tyhma.png)
 
-> `Evil Sprite:`![eviltyhma](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/NPCs/evil3.png)
+> `Evil Sprite:`![eviltyhma](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/NPCs/tyhma_evil.png)
 
-![moodboard](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/Moodboards/Thyma.png)
+![moodboard](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/Moodboards/thyma.png)
 
 ## NPCS
 
@@ -81,9 +81,9 @@ energy, in this stage is where he wants to explain you everything about his prod
 _Story Synopsis:_
 Mid-aged man with a huge mental disorder, he has everything scattered by the forge, everybody in the village thinks he has lost his mind but he’s an absolute genius blacksmithing.
 
-> `Sprite:`![tyhma](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/NPCs/4.png)
+> `Sprite:`![tyhma](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/NPCs/hullu.png)
 
-![moodboard](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/Moodboards/Hullu.png)
+![moodboard](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/Moodboards/hullu.png)
 
 **Pomo - Inkeeper**
 
@@ -94,9 +94,9 @@ really if it is a “shell” or if she’s really like that.
 _Story Synopsis:_
 Old woman with a long-life experience, she introduces us the first quest and she’s one of the founders of Laventeli, she is well recognized in the village as she was a former major.
 
-> `Sprite:`![tyhma](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/NPCs/5.png)
+> `Sprite:`![tyhma](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/NPCs/pomo.png)
 
-![moodboard](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/Moodboards/Pomo.png)
+![moodboard](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/Moodboards/pomo.png)
 
 **Kuolema - Reaper**
 
@@ -106,18 +106,18 @@ you unless you get his attention.
 _Story Synopsis:_
 Representation of death in hearth, shown as a tall man with a great sickle, he lives outside the cemetery because he is tired of the souls that have been bothering him for centuries.
 
-> `Sprite:`![tyhma](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/NPCs/6.png)
+> `Sprite:`![tyhma](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/NPCs/kuolema.png)
 
-![moodboard](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/Moodboards/Kuolema.png)
+![moodboard](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/Moodboards/kuolema.png)
 
 ## Sidelines NPCs
 
 * Customer 1: Drunk young man, outgoing and jerking all the time.
-> `Sprite:`![customer1](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/NPCs/customer.png)
+> `Sprite:`![customer1](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/NPCs/customer_1.png)
 * Customer 2: Friend of Customer 1, he’s just annoyed of his friend.
-> `Sprite:`![customer2](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/NPCs/customer2.png)
+> `Sprite:`![customer2](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/NPCs/customer_2.png)
 * Customer 3: She’s an explorer that is taking a break from his journey.
-> `Sprite:`![customer3](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/NPCs/customer3.png)
+> `Sprite:`![customer3](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/NPCs/customer_3.png)
 
 * Woodcutter: He’s just going everyday to the forest to search for wood to sell.
 > `Sprite:`![woodcutter](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/NPCs/woodcutter.png)
@@ -128,25 +128,25 @@ Representation of death in hearth, shown as a tall man with a great sickle, he l
 
 Goblin:
 * In-Battle Art:
-![goblin](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Monsters/Goblin/Idle.png)
+![goblin](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Monsters/Goblin/idle.png)
 
 Skeleton:
 * In-Battle Art:
-![skeleton](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Monsters/Skeleton/Idle.png)
+![skeleton](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Monsters/Skeleton/idle.png)
 
 Sewers Monster:
 * In-Battle Art:
-![sewermonster](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Monsters/SewersMonsters/18.png)
-![sewermonster](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Monsters/SewersMonsters/18b.png)
-![sewermonster](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Monsters/SewersMonsters/18bw.png)
-![sewermonster](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Monsters/SewersMonsters/18s.png)
+![sewermonster](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Monsters/SewersMonsters/monster_1.png)
+![sewermonster](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Monsters/SewersMonsters/monster_2.png)
+![sewermonster](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Monsters/SewersMonsters/monster_3.png)
+![sewermonster](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Monsters/SewersMonsters/monster_4.png)
 
 Fongus:
 * In-Battle Art:
-![fongus](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Monsters/SewersMonsters/30.png)
-![fongus](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Monsters/SewersMonsters/30b.png)
-![fongus](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Monsters/SewersMonsters/30bw.png)
-![fongus](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Monsters/SewersMonsters/30s.png)
+![fongus](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Monsters/SewersMonsters/tiny_1.png)
+![fongus](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Monsters/SewersMonsters/tiny_2.png)
+![fongus](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Monsters/SewersMonsters/tiny_3.png)
+![fongus](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Monsters/SewersMonsters/tiny_4.png)
 
 ***
 
@@ -159,18 +159,18 @@ Fongus:
 ### Weapons and armors
 * Slingshot
 
-> `Art`:![slingshot](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Arsenal/Icons/Slingshots/rpg_icons_141.png)
+> `Art`:![slingshot](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Arsenal/Icons/Slingshots/slingshot.png)
 
 * Bow 
 
-> `Art`:![bow](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Objects/bow_01a.png)
+> `Art`:![bow](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Objects/bow.png)
 
 * Sword
 
-> `Art:`:![Sword](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Arsenal/Icons/Swords/rpg_icons_25.png)
+> `Art:`:![Sword](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Arsenal/Icons/Swords/sword.png)
 * Spell Book
 
-> `Art:`![spellbook](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Objects/book_01a.png)
+> `Art:`![spellbook](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Objects/book.png)
 * Helmet
 
 > `Art`:![Helmet](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Objects/helmet.png)
@@ -191,19 +191,19 @@ Fongus:
 
 * Health Potion
 
-> `Art`:![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Arsenal/Icons/Consumables/rpg_icons_129.png)
+> `Art`:![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Arsenal/Icons/Consumables/health_potion.png)
 
 * Experience Potion
 
-> `Art`:![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Arsenal/Icons/Consumables/rpg_icons_130.png)
+> `Art`:![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Arsenal/Icons/Consumables/xp_potion.png)
 
 * Gold Coin
 
-> `Art`:![hat](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Objects/coin_04d.png)
+> `Art`:![hat](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Objects/coins.png)
 
 * Herbs
 
-> `Art`:![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Arsenal/Icons/Consumables/rpg_icons_133.png)
+> `Art`:![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Arsenal/Icons/Consumables/herbs.png)
 
 * Skull
 

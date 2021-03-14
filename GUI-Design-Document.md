@@ -2,6 +2,7 @@
 * [GUI Design Document](https://github.com/AitorAlvarez17/Project2-RPG/wiki/GUI-Design-Document#gui-design-document)
 * [Menus and HUD](https://github.com/AitorAlvarez17/Project2-RPG/wiki/GUI-Design-Document#menus-and-hud)
 * [Flowcharts](https://github.com/AitorAlvarez17/Project2-RPG/wiki/GUI-Design-Document#flowcharts)
+* [Art & Feedback]()
 * [Sprites](https://github.com/AitorAlvarez17/Project2-RPG/wiki/GUI-Design-Document#sprites)
 
 
@@ -96,6 +97,11 @@ These are three flowcharts that explain the navigation through the different men
 
 ## 4. Shop Menu
 ![shopmenu_flowchart](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/uidesigndocument/flowcharts/shop_menu.png)
+
+# Art & Feedback
+The artistic approach for the menus and HUD is minimalistic and clean. We are going to use the color palette mentioned in the Art Bible and a design that fits our theme. 
+
+As for feedback, the player is going to have audio and visual feedback. When hovering the mouse or controller over the different options, the buttons are going to change color. When clicking them, there is going to be a sound and a change of color as well.
 
 # Sprites
 

@@ -22,8 +22,7 @@ Every location in the world is viewed through a topdown 2D orthographic tile bas
 
 As you can read on the wiki page about the GUI Design Document the only HUD that will be displayed will be the minimap and the dialogue in case it is necessary, here you can see the artistic view of them.
 
-![dialogue](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/hud/dialogue.png)
-![minimap](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/hud/minimap.png)
+![minimap](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/hud/wikiImage.png)
 
 
 # Character and Enemies

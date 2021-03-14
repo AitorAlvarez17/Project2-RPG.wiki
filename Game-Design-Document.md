@@ -103,6 +103,17 @@ This is the last main area, after completing the graveyard puzzle the player dis
 |                 | Stone Shot             | Hurts the enemy and decreases its life                           | -2 hp  | Every 3 turns     |
 |                 | Diamond Shot           | Hurts the enemy and decreases its life                           | -4 hp  | Every 5 turns     |
 
+## Items stats
+
+| Item        | Stats  |
+| ----------- | ------ |
+| Money pouch | 10 $   |
+| Money bag   | 50 $   |
+| Money chest | 100 $  |
+| XP potion   | 30 xp  |
+| HP potion   | 30 hp  |
+
+
 # Quests
 
 # Puzzles

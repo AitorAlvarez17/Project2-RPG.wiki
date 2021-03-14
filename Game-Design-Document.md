@@ -1,5 +1,5 @@
 # Content
-* [Game Pillars]()
+* [Game Pillars](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Game-Design-Document#game-pillars)
 * [Controls & Gameplay Features]()
 * [Quests and Puzzle Solutions]()
 

@@ -6,7 +6,12 @@ Because of this, we came up with two main QA processes in order as well as a Com
 
 ### Notion system
 We have integrated all the required points for each assignment inside Notion, a web that allows us to use the agile system to manage our project. By separating each task into tickets we can keep a clear tracking of how the project is been developed, how much work have we done and how much work is still remaining. Completing all the points means that we have completed all the points requested for each delivery, and anything extra would be an add-on.
+Assignment 1 in notion:
+![Assigment 1 header](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Screenshots/Qa%20Workflow/assigment%201%20header.PNG)
 
+This is the structure of each ticket in all the deliveries, they have the status property (as will be explained at the end with the bug explanation) as well as a description and who is completing the task.
+
+![Assignment 1 ticket](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Screenshots/Qa%20Workflow/Assigment%201%20ticket.PNG)
 
 On top of this system, we have integrated two analysis systems to maintain the quality of our product:
 
@@ -18,18 +23,22 @@ if by any chance the team member is unable to fix that problem right away, and i
 In order to be able to have an overall quality in our product, we will carry out periodical "QA sessions" where some of the members will play specific scenarios searching for bugs and problems with the game. This process will be documented as well and posted on the notion page.
 
 ## QA production Workflow
-The main workflow that we are going to use throughout the process is combined with our production plan. We have decided on specific weeks for bug fixing for each assignment. We will compile as many bugs as we can through the previous weeks and if we were not able to solve them to that point, we will dedicate the remaining time just to solve them. 
+The main workflow that we are going to use throughout the process is combined with our production plan. We have decided on specific weeks for bug fixing for each assignment. We will compile as many bugs as we can through the previous weeks and if we were not able to solve them to that point, we will dedicate the remaining time just to solve them. Regarding the deliveries, we have collected them in groups inside notion.
 
-The QA workflow will be divided into three main milestones:
+The QA workflow will be divided into 4 main milestones, representing each assignment:
 
-### Pre-Production Workflow
+### Concept Discovery
+This is an image of the middle of the production of the first assignment.
+![Assigment 1 mid delivery](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Screenshots/Qa%20Workflow/Notion%201.PNG)
 
-### Alpha Workflow
-This workflow will be centered mostly on the UI and artistic part of the game because this delivery requires mostly Audio, UI, and artistic improvements.
-Because of this, we will 
+### Vertical Slice
+![Assignment 2](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Screenshots/Qa%20Workflow/Assigment%202.PNG)
 
-### Gold Workflow
+### Alpha 
+![Assignment 3](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Screenshots/Qa%20Workflow/Assigment%203.PNG)
 
+### Gold 
+![Assignment 4](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Screenshots/Qa%20Workflow/Assigment%204.PNG)
 
 ## Software
 We will be using both Notion and Github to track all the bugs that will be found throughout the whole process.

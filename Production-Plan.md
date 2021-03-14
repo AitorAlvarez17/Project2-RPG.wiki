@@ -1,7 +1,7 @@
 # Content
 * [Introduction](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Production-Plan#introduction)
 * [Calendar](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Production-Plan#calendar)
-* [Meetings and Sprints]()
+* [Meetings and Sprints](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Production-Plan#record-of-the-meetings-and-each-sprint)
 * [Risk and Contingency List]()
 
 # Introduction

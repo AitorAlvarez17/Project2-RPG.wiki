@@ -59,21 +59,26 @@ There are four main areas that the player will be able to explore during the gam
 
 ## Forest
 This is the starting area, where the player wakes up, faces their first enemies and later on returns for the completion of sidequests. It is in this area where every story ends, both the loop ending or the true ending.
+
 ![Forest](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/gamedesigndocument/map_forest.png)
 
 ## Town
 Second main area of the game. Here the player will be able to interact with NPC's, get quests from the tavern and also buy better equipment in the blacksmith.
+
 ![Town](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/gamedesigndocument/map_town.png)
 
 ## Graveyard
 The graveyard, above the town, is designed after a religious cross and it is a place filled with skeletons, where the player will go for a quest, and discover that there is a secret entrance to the sewers, a place not known by anyone.
+
 ![Graveyard](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/gamedesigndocument/map_graveyard.png)
 
 ## Sewers
 This is the last main area, after completing the graveyard puzzle the player discovers this place, filled with far worse enemies than the graveyard. It is also the place where we find out who we really are.
+
 ![Sewers](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/gamedesigndocument/map_sewers.png)
 
 ## Full Map
+
 ![Map](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/gamedesigndocument/map_all.png)
 
 # Stats Definition

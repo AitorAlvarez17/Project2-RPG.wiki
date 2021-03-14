@@ -47,7 +47,7 @@ She wakes up in the middle of the forest without remembering nothing, her person
 
 > `Evil Sprite:`![eviletoisto](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/NPCs/toisto_evil.png)
 
-![moodboard](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/Moodboards/toisto.png)
+![moodboard](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/Moodboards/Toisto.png)
 
 
 **Tyhma - Companion**
@@ -63,7 +63,7 @@ He is a classic secondary character, citizen of Laventeli he is the one that wak
 
 > `Evil Sprite:`![eviltyhma](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/NPCs/tyhma_evil.png)
 
-![moodboard](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/Moodboards/thyma.png)
+![moodboard](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/Moodboards/Thyma.png)
 
 ## NPCS
 
@@ -83,7 +83,7 @@ Mid-aged man with a huge mental disorder, he has everything scattered by the for
 
 > `Sprite:`![tyhma](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/NPCs/hullu.png)
 
-![moodboard](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/Moodboards/hullu.png)
+![moodboard](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/Moodboards/Hullu.png)
 
 **Pomo - Inkeeper**
 
@@ -96,7 +96,7 @@ Old woman with a long-life experience, she introduces us the first quest and she
 
 > `Sprite:`![tyhma](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/NPCs/pomo.png)
 
-![moodboard](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/Moodboards/pomo.png)
+![moodboard](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/Moodboards/Pomo.png)
 
 **Kuolema - Reaper**
 
@@ -108,7 +108,7 @@ Representation of death in hearth, shown as a tall man with a great sickle, he l
 
 > `Sprite:`![tyhma](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/NPCs/kuolema.png)
 
-![moodboard](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/Moodboards/kuolema.png)
+![moodboard](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/Moodboards/Kuolema.png)
 
 ## Sidelines NPCs
 
@@ -128,11 +128,11 @@ Representation of death in hearth, shown as a tall man with a great sickle, he l
 
 Goblin:
 * In-Battle Art:
-![goblin](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Monsters/Goblin/idle.png)
+![goblin](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Monsters/Goblin/Idle.png)
 
 Skeleton:
 * In-Battle Art:
-![skeleton](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Monsters/Skeleton/idle.png)
+![skeleton](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/ArtObjects/Monsters/Skeleton/Idle.png)
 
 Sewers Monster:
 * In-Battle Art:

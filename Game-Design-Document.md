@@ -1,11 +1,16 @@
-# GUI DESIGN DOCUMENT
-## Game Pillars
+# Content
+* [Game Pillars]()
+* [Controls & Gameplay Features]()
+* [Quests and Puzzle Solutions]()
+
+# Game Pillars
 - **Story**: This is a heavily story focused game. The whole development is built around the narrative.
 - **Combat**: The main mechanic of the game is combat. In order to level up and win money, the player must combat the different enemies that can be found throughout the entire map. 
 - **Mystery**: The main story of the game is a mystery to the characters and players so, by following certain quests, they are able to solve the mystery and finish the game.
 - **Puzzle solving:** There are a total of three puzzles throughout the game and they are an intellectual challenge to the player, since the solution is not provided in the game.
 - **Exploring**: There are items scattered around the map and players can only find them if they explore outside of the quests.
-## Controls & Gameplay features
+
+# Controls & Gameplay features
 - The objective of this game is to break the loop, and players can do so by writing in the diary right after discovering the truth and before losing the memory again. This way, next time they lose the memory they know exactly what their purpose  is without having to repeat the loop and risking losing the memory again.
 - The game has turn-based combats, which involve the main character’s party (main character + second hand) and the monster they are battling against.
 - The type of attacks the player uses depends on the class of its character. There are three classes: wizard, warrior and archer, which players choose at the beginning of the first battle. In case of being a wizard,  the attack is magic spells. If the player chooses a warrior, the attack is done with any melee weapon. If the character is an archer, the attack is done with any distance weapon.
@@ -30,7 +35,7 @@ Gamepad controls:
 - **x/a:** to interact
 - **left arrow:** to open the character menu
 
-## Quests and puzzle solutions
+# Quests and puzzle solutions
 There are three puzzles in total in the game. The first one can be found at the cemetery and it opens the entrance to the sewers. In order to solve the puzzle, players must touch the graves of the cemetery in a certain order. In case that they touch the correct grave an affirmation sound effect will play, but if the grave is not the one the player is supposed to touch, a sound effect indicating that it is incorrect will play and the player will have to start over. After touching all the graves in the correct order, the entrance will open.
 
 ![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/gamedesigndocument/Puzzle1.PNG)

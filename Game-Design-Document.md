@@ -79,20 +79,20 @@ This is the last main area, after completing the graveyard puzzle the player dis
 # Stats Definition
 ## Characters abilities
 
-| Character       | Ability                | Ability description  | Stats  | Availability  |
-| --------------- | ---------------------- | -------------------- | ------ | ------------- |
-| Wizard Toisto   | Cursing Orb            | 6th March           |        |               |
+| Character       | Ability                | Ability description                         | Stats  | Availability  |
+| --------------- | ---------------------- | ------------------------------------------- | ------ | ------------- |
+| Wizard Toisto   | Cursing Orb            | Hurts the enemy and decreases its life           |        |               |
 |                 | Rejuvity Spell         | 6th March            |        |               |
 |                 | Infinity Thorns        | 6th March            |        |               |
-| Warrior Toisto  | Sword Slash            | 6th March            |        |               |
+| Warrior Toisto  | Sword Slash            | Hurts the enemy and decreases its life            |        |               |
 |                 | Indestructible Shield  | 6th March            |        |               |
-|                 | Sublime Smite          | 6th March            |        |               |
-| Archer Toisto   | Sword Slash            | 6th March            |        |               |
-|                 | Indestructible Shield  | 6th March            |        |               |
-|                 | Sublime Smite          | 6th March            |        |               |
-| Tyhma           | Sword Slash            | 6th March            |        |               |
-|                 | Indestructible Shield  | 6th March            |        |               |
-|                 | Sublime Smite          | 6th March            |        |               |
+|                 | Sublime Smite          | Hurts the enemy and decreases its life            |        |               |
+| Archer Toisto   | Swift Shot             | Hurts the enemy and decreases its life            |        |               |
+|                 | Heart Struck           | 6th March            |        |               |
+|                 | Hawk's Eye             | Hurts the enemy and decreases its life            |        |               |
+| Tyhma           | Paper Shot             | Hurts the enemy and decreases its life            |        |               |
+|                 | Stone Shot             | Hurts the enemy and decreases its life            |        |               |
+|                 | Diamond Shot           | Hurts the enemy and decreases its life            |        |               |
 
 # Quests
 

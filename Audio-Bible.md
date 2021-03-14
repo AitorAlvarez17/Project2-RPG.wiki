@@ -11,20 +11,18 @@
 In this document we will explain the different audio related aspects of the game. It contains information about the basis of our audio orientation, the music and sound effects key points, technology limitations and the naming conventions rules.
 
 # Audio Pillars
-8-Bit
-
-Dynamic
-
-Situational
+* 8-Bit
+* Dynamic
+* Situational
 
 # Technology
-**Platform:** PC
+* **Platform:** PC
 
-**File Format:** we will be using .wav format for the sound effects and .ogg for the soundtracks.
+* **File Format:** we will be using .wav format for the sound effects and .ogg for the soundtracks.
 
-**Data Budget:** this game won’t have any limitation on the weight of the sounds.
+* **Data Budget:** this game won’t have any limitation on the weight of the sounds.
 
-**Middleware:** to cut and edit the audio we will use Logic (Mac) and Abbleton (Windows).
+* **Middleware:** to cut and edit the audio we will use Logic (Mac) and Abbleton (Windows).
 
 # Naming Conventions
 **Music:** zone_situation.wav

@@ -1,6 +1,14 @@
+# Content
+* [Introduction]()
+* [Calendar]()
+* [Meetings and Sprints]()
+* [Risk and Contingency List]()
+
+# Introduction
 Our production plan is based On each assignment's dates and deliveries. We went through every delivery and separated the sprints in weeks, each one with a meeting where we will check the results of our work. In order to do the job easier and cleaner, we implemented a whole notion system with every requirement for each delivery separated into tickets that will help us have a clear view of the progress of the project.
 
-#### Calendar
+
+# Calendar
 
 
 |            | Monday                                                       | Tuesday | Wednesday | Thursday | Friday                  | Saturday                                           | Sunday                                |
@@ -20,7 +28,8 @@ Our production plan is based On each assignment's dates and deliveries. We went 
 |  May 24th  | Meeting: Planning Sprint 10 - Bug fixing and polishing       |         |           |          |                         |                                                    | Meeting: Gold build review            |
 |  May 31th  | Meeting: Planning Sprint 11 - Website and presentation tasks |         |           |          |                         | Meeting: Review assignment 4                       | Delivery assignment 4                 |
 
-#### Record of the meetings and each Sprint
+
+# Record of the meetings and each Sprint
 
 | Sprint #                            | Predicted time | Real-time  |
 | ----------------------------------- | -------------- | ---------- |
@@ -36,7 +45,8 @@ Our production plan is based On each assignment's dates and deliveries. We went 
 | 10: Bug fixing and polishing        | 30th May       |            |
 | 11: Website and presentation tasks  | 5th June       |            |
 
-#### Risk and contingency list
+
+# Risk and contingency list
 
 After some meetings on our team, we conclude that there are some topics that could delay the planning method we have planned.
 

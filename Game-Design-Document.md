@@ -79,12 +79,12 @@ This is the last main area, after completing the graveyard puzzle the player dis
 # Stats Definition
 ## Characters stats
 
-| Character       | Life   | Attack |
-| --------------- | ------ | ------ |
-| Wizard Toisto   | 40 hp  | 60 ad  |
-| Warrior Toisto  | 60 hp  | 40 ad  |
-| Archer Toisto   | 50 hp  | 50 ad  |
-| Tyhma           | 50 hp  | 50 ad  |
+| Character       | Life   |
+| --------------- | ------ |
+| Wizard Toisto   | 40 hp  |
+| Warrior Toisto  | 60 hp  |
+| Archer Toisto   | 50 hp  |
+| Tyhma           | 50 hp  |
 
 ## Characters abilities
 

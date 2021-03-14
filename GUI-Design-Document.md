@@ -10,13 +10,13 @@ This document contains the explanation and examples of the user interface design
 
 # Menus and HUD
 First, this is the list of the different screens in our game:
-1. Main menu
-2. Pause menu
-3. Character menu
-4. Battle menu
-5. In-game HUD
-6. Shop Menu
-7. Settings Menu
+1. [Main menu](https://github.com/AitorAlvarez17/Project2-RPG/wiki/GUI-Design-Document#1-main-menu)
+2. [Pause menu](https://github.com/AitorAlvarez17/Project2-RPG/wiki/GUI-Design-Document#2-pause-menu)
+3. [Character menu](https://github.com/AitorAlvarez17/Project2-RPG/wiki/GUI-Design-Document#3-character-menu)
+4. [Battle menu](https://github.com/AitorAlvarez17/Project2-RPG/wiki/GUI-Design-Document#4-battle-menu)
+5. [In-game HUD](https://github.com/AitorAlvarez17/Project2-RPG/wiki/GUI-Design-Document#5-in-game-hud)
+6. [Shop Menu](https://github.com/AitorAlvarez17/Project2-RPG/wiki/GUI-Design-Document#6-shop-menu)
+7. [Settings Menu](https://github.com/AitorAlvarez17/Project2-RPG/wiki/GUI-Design-Document#7-settings-menu)
 
 
 ## 1. Main Menu

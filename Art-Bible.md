@@ -40,7 +40,6 @@ and starts the second stage, where she starts getting powerful and rising up his
 tyranny.
 
 _Story Synopsis:_
-
 She wakes up in the middle of the forest without remembering nothing, her personality evolves within the game, from the point where she doesn’t know nothing to the final point where she remembers her role as a villain.
 
 > `Sprite:`![toisto](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/ArtBible/NPCs/toisto.png)

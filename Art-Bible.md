@@ -197,7 +197,7 @@ Fongus:
 
 > `Art`:![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/arsenal/icons/consumables/rpg_icons_130.png)
 
-* Money
+* Gold Coin
 
 > `Art`:![hat](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/objects/coin_04d.png)
 

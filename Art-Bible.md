@@ -124,7 +124,7 @@ _cemetery because he is tired of the souls that have been bothering him for cent
 * Tailor: Weaves using the same web as the spiders of the forest.
 > `Sprite:`![tailor](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/npcs/tailor.png)
 
-## Enemies
+## Enemies & Boss
 
 Goblin:
 * In-Battle Art:
@@ -147,6 +147,8 @@ Fongus:
 ![fongus](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/monsters/SawersMonsters/30b.png)
 ![fongus](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/monsters/SawersMonsters/30bw.png)
 ![fongus](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/monsters/SawersMonsters/30s.png)
+
+### Boss: Garbagedon
 
 ## Objects
 

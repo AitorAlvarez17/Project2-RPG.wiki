@@ -148,6 +148,23 @@ Every gear object has 5 variations which modify the stats.
 | Archer Toisto  | Bow and Arrows   |
 | Tyhma          | Slingshot        |
 
+### Accessories
+| Class   | Object          | Object description                  | Stats  |
+| ------- | --------------- | ----------------------------------- | ------ |
+| Wizard  | Fire ring       | Damages the enemy during a 5 turns  | -2 hp  |
+|         | Ice ring        | Freezes the enemy during one turn   |        |
+|         | Poison ring     | Reduces the enemy's attack          | -2 ad  |
+|         | Thunder ring    | Increases the player's attack       | +2 ad  |
+| Warrior | Fire blade      | Damages the enemy during a 5 turns  | -2 hp  |
+|         | Ice blade       | Freezes the enemy during one turn   |        |
+|         | Poison blade    | Reduces the enemy's attack          | -2 ad  |
+|         | Thunder blade   | Increases the player's attack       | +2 ad  |
+| Archer  | Fire arrows     | Damages the enemy during a 5 turns  | -2 hp  |
+|         | Ice arrows      | Freezes the enemy during one turn   |        |
+|         | Poison arrows   | Reduces the enemy's attack          | -2 ad  |
+|         | Thunder arrows  | Increases the player's attack       | +2 ad  |
+
+
 # Quests
 
 # Puzzles

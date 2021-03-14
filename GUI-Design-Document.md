@@ -15,6 +15,8 @@ First, this is the list of the different screens in our game:
 3. Character menu
 4. Battle menu
 5. In-game HUD
+6. Shop Menu
+7. Settings Menu
 
 
 ## 1. Main Menu
@@ -39,6 +41,7 @@ The pause menu is going to be accessed by pressing ESC. A little menu is going t
 Screen Layout:
 ![pausemenu_screen](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/uidesigndocument/menulayouts/pause_menu.png)
 
+
 ## 3. Character Menu
 This menu is going to include the inventory, stats and equipment of the player. It is going to be accessed by clicking I or TAB. A screen is going to appear with the information about the objects the player is carrying as well as the stats and gear they have. This is all the information this screen is going to display:
 - __Inventory__: a list of the items the player has.
@@ -48,17 +51,36 @@ This menu is going to include the inventory, stats and equipment of the player. 
 Screen Layout:
 ![charactermenu_screen](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/uidesigndocument/menulayouts/character_menu.png)
 
+
 ## 4. Battle Menu
 The battle menu, or screen, cannot be accessed. It will only appear when the player is in combat. After a short battle transition, this screen is going to appear. It is going to have any relevant information for the fight.
 
 Screen Layout:
 ![battlemenu_screen](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/uidesigndocument/menulayouts/battle_hud.png)
 
+
 ## 5. In-game HUD
 THE HUD is not a menu, it is the information displayed in-game which is available to the player. The HUD is only going to contain a minimap to guide the player, and, when there is dialogue, a dialogue box.
 
 Screen Layout:
 ![battlemenu_screen](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/uidesigndocument/menulayouts/ingame_hud.png)
+
+
+## 6. Shop Menu
+The shop menu is where the player will be able to sell or buy items with the money they earn in-game. 
+
+Screen Layout:
+![shop_menu](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/uidesigndocument/menulayouts/shop_menu.png)
+
+
+## 7. Settings Menu
+Here, the player will be able to adjust the settings of the game in relation with the graphics, the audio and the control.
+
+Screen Layouts:
+![settings_graphics](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/uidesigndocument/menulayouts/settings_graphics.png)
+![settings_audio](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/uidesigndocument/menulayouts/settings_audio.png)
+![settings_controls](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/uidesigndocument/menulayouts/settings_controls.png)
+
 
 # Flowcharts
 These are three flowcharts that explain the navigation through the different menus:
@@ -71,6 +93,9 @@ These are three flowcharts that explain the navigation through the different men
 
 ## 3. Battle Menu
 ![battlemenu_flowchart](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/uidesigndocument/flowcharts/battle_menu.png)
+
+## 4. Shop Menu
+![shopmenu_flowchart](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/uidesigndocument/flowcharts/shop_menu.png)
 
 # Sprites
 

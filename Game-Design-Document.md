@@ -105,13 +105,13 @@ This is the last main area, after completing the graveyard puzzle the player dis
 
 ## Items stats
 
-| Item        | Stats  |
-| ----------- | ------ |
-| Money pouch | 10 $   |
-| Money bag   | 50 $   |
-| Money chest | 100 $  |
-| XP potion   | 30 xp  |
-| HP potion   | 30 hp  |
+| Item        | Stats      |
+| ----------- | ---------- |
+| Money pouch | 10 coins   |
+| Money bag   | 50 coins   |
+| Money chest | 100 coins  |
+| XP potion   | 30 xp      |
+| HP potion   | 30 hp      |
 
 ## Gear
 Every gear object has 5 variations which modify the stats.

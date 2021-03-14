@@ -28,17 +28,20 @@ The main workflow that we are going to use throughout the process is combined wi
 The QA workflow will be divided into 4 main milestones, representing each assignment:
 
 ### Concept Discovery
-This is an image of the middle of the production of the first assignment.
 ![Assigment 1 mid delivery](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Screenshots/Qa%20Workflow/Notion%201.PNG)
+[First Assignment link](https://www.notion.so/4dee1aa366e348768a587a1b82e84643?v=0edd7077655f40ee84e6198e60c9741a)
 
 ### Vertical Slice
 ![Assignment 2](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Screenshots/Qa%20Workflow/Assigment%202.PNG)
+[Second Assignment link](https://www.notion.so/05ec581cb4484820a2f464efe18ffa19?v=39eadc445bc944b29404060939b40d9b)
 
 ### Alpha 
 ![Assignment 3](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Screenshots/Qa%20Workflow/Assigment%203.PNG)
+[third Assignment link](https://www.notion.so/54732c49ecc3428ea67001613023ec6e?v=017e7ad0f5bd4d68b8f9167f1dc01cfe)
 
 ### Gold 
 ![Assignment 4](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Screenshots/Qa%20Workflow/Assigment%204.PNG)
+[Fourth Assignment link](https://www.notion.so/464a8b75af5743ca85ad897eeb06caa1?v=dbf5620c86974a89bf025fc9da88caba)
 
 ## Software
 We will be using both Notion and Github to track all the bugs that will be found throughout the whole process.
@@ -54,6 +57,8 @@ The status property will indicate if the bus has been fixed if it's been fixed o
 ![Notion distribution](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Screenshots/Qa%20Workflow/Bug%20fixing.PNG)
 
 ![Bug](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Screenshots/Qa%20Workflow/Bug%20fixing%202.PNG)
+
+[Bug fixing board link](https://www.notion.so/BUG-FIXING-fe080b8c4e8d4ebe872d6715fdf3d8e4)
 
 ## Final analysis
 

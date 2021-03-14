@@ -44,6 +44,8 @@ _evolves within the game, from the point where she doesn’t know nothing to the
 _where she remembers his role as a villain_
 
 > `Sprite:`![toisto](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/npcs/2.png)
+![moodboard](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/moodboards/Toisto.png)
+
 
 **Tyhma - Companion**
 

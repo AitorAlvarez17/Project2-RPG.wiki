@@ -113,6 +113,16 @@ This is the last main area, after completing the graveyard puzzle the player dis
 | XP potion   | 30 xp  |
 | HP potion   | 30 hp  |
 
+## Gear
+Every gear object has 5 variations which modify the stats.
+
+| Type       | Color  | Stats         |
+| ---------- | ------ | ------------- |
+| Common     | Grey   | +0 ad/+0 hp   |
+| Rare       | Green  | +2 ad/+2 hp   |
+| Epic       | Blue   | +4 ad/+4 hp   |
+| Mythic     | Purple | +8 ad/+8 hp   |
+| Legendary  | Yellow | +12 ad/+12 hp |
 
 # Quests
 

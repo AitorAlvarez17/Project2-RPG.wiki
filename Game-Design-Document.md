@@ -7,7 +7,7 @@
 * [Puzzles](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Game-Design-Document#puzzles)
 
 # Introduction
-In this document you will find an in depht description of all the features of the game.
+In this document you will find an in depht description of all the design process of the game, including the core pillars, the story plot, the main features and controls as well as the stats, quests and puzzles explained.
 
 # Game Pillars
 - **Story**: This is a heavily story focused game. The whole development is built around the narrative.

@@ -16,11 +16,11 @@ Because of this, we came up with two main QA processes in order as well as a Com
 ### Notion system
 We have integrated all the required points for each assignment inside Notion, a web that allows us to use the agile system to manage our project. By separating each task into tickets we can keep a clear tracking of how the project is been developed, how much work have we done and how much work is still remaining. Completing all the points means that we have completed all the points requested for each delivery, and anything extra would be an add-on.
 Assignment 1 in Notion:
-![Assignment 1 header](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/QAWorkflow/assigment%201%20header.PNG)
+![Assignment 1 header](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/QAWorkflow/assigment_1_header.PNG)
 
 This is the structure of each ticket in all the deliveries, they have the status property (as will be explained at the end with the bug explanation) as well as a description and who is completing the task.
 
-![Assignment 1 ticket](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/QAWorkflow/Assigment%201%20ticket.PNG)
+![Assignment 1 ticket](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/QAWorkflow/assigment_1_ticket.PNG)
 
 On top of this system, we have integrated two analysis systems to maintain the quality of our product:
 
@@ -37,19 +37,19 @@ The main workflow that we are going to use throughout the process is combined wi
 The QA workflow will be divided into 4 main milestones, representing each assignment:
 
 ### Concept Discovery
-![Assignment 1 mid delivery](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/qaworkflow/Notion%201.PNG)
+![Assignment 1 mid delivery](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/QAWorkflow/notion_1.PNG)
 [First Assignment link](https://www.notion.so/4dee1aa366e348768a587a1b82e84643?v=0edd7077655f40ee84e6198e60c9741a)
 
 ### Vertical Slice
-![Assignment 2](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/qaworkflow/Assigment%202.PNG)
+![Assignment 2](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/QAWorkflow/assigment_2.PNG)
 [Second Assignment link](https://www.notion.so/05ec581cb4484820a2f464efe18ffa19?v=39eadc445bc944b29404060939b40d9b)
 
 ### Alpha 
-![Assignment 3](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/QAWorkflow/Assigment%203.PNG)
+![Assignment 3](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/QAWorkflow/assigment_3.PNG)
 [Third Assignment link](https://www.notion.so/54732c49ecc3428ea67001613023ec6e?v=017e7ad0f5bd4d68b8f9167f1dc01cfe)
 
 ### Gold 
-![Assignment 4](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/QAWorkflow/Assigment%204.PNG)
+![Assignment 4](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/QAWorkflow/assigment_4.PNG)
 [Fourth Assignment link](https://www.notion.so/464a8b75af5743ca85ad897eeb06caa1?v=dbf5620c86974a89bf025fc9da88caba)
 
 # Software
@@ -63,9 +63,9 @@ Each bug will have the same properties as the notion tickets we will be using. T
 This "importance" property measures how quickly do we need to fix the bug. It will be separated between Low priority, medium priority, and high priority(represented by an IMPORTANT sign in front).
 The status property will indicate if the bus has been fixed if it's been fixed on if no one has taken the ticket to fix it. So it will have three options, not started, WIP(work in progress), and completed.
 
-![Notion distribution](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/QAWorkflow/Bug%20fixing.PNG)
+![Notion distribution](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/QAWorkflow/bug_fixing.PNG)
 
-![Bug](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/QAWorkflow/Bug%20fixing%202.PNG)
+![Bug](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/QAWorkflow/bug_fixing_2.PNG)
 
 [Bug fixing board link](https://www.notion.so/BUG-FIXING-fe080b8c4e8d4ebe872d6715fdf3d8e4)
 

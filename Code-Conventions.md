@@ -1,6 +1,6 @@
 # Content
 * [Introduction](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Code-Conventions#introduction)
-* [C++ Coding Style Conventions]()
+* [C++ Coding Style Conventions](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Code-Conventions#c-coding-style-conventions)
 * [Files and Directory Conventions]()
 
 # Introduction

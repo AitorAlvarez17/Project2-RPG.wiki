@@ -163,14 +163,14 @@ Fongus:
 
 * Bow 
 
-> `Art`:![slingshot](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/arsenal/icons/slingshots/bow_01a.png)
+> `Art`:![bow](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/arsenal/icons/slingshots/bow_01a.png)
 
 * Sword
 
 > `Art:`:![Sword](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/arsenal/icons/swords/rpg_icons_25.png)
 * Spell Book
 
-> `Art:`![Scepter](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/arsenal/icons/staffs/book_01a.png)
+> `Art:`![spellbook](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/arsenal/icons/staffs/book_01a.png)
 * Helmet
 
 > `Art`:![Helmet](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/objects/helmet.png)

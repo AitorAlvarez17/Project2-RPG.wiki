@@ -46,6 +46,8 @@ _where she remembers his role as a villain_
 
 > `Sprite:`![toisto](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/npcs/2.png)
 
+> `Evil Sprite:`![eviletoisto](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/npcs/evil2.png)
+
 ![moodboard](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/moodboards/Toisto.png)
 
 
@@ -60,6 +62,8 @@ _He is a classic secondary character, citizen of Pueblo Lavanda he is the one th
 _and as a result of it he stays in the loop with him._
 
 > `Sprite:`![tyhma](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/npcs/3.png)
+
+> `Evil Sprite:`![eviltyhma](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/npcs/3.png)
 
 ![moodboard](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/moodboards/Thyma.png)
 

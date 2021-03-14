@@ -44,6 +44,7 @@ _evolves within the game, from the point where she doesn’t know nothing to the
 _where she remembers his role as a villain_
 
 > `Sprite:`![toisto](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/npcs/2.png)
+
 ![moodboard](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/moodboards/Toisto.png)
 
 
@@ -58,6 +59,8 @@ _He is a classic secondary character, citizen of Pueblo Lavanda he is the one th
 _and as a result of it he stays in the loop with him._
 
 > `Sprite:`![tyhma](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/npcs/3.png)
+
+![moodboard](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/moodboards/Thyma.png)
 
 ## NPCS
 
@@ -77,6 +80,8 @@ _everybody in the village thinks he has lost his mind but he’s an absolute gen
 
 > `Sprite:`![tyhma](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/npcs/4.png)
 
+![moodboard](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/moodboards/Hullu.png)
+
 **Pomo - Inkeeper**
 
 Serious woman with a strong personality, widely respected because of his common sense, 
@@ -89,6 +94,8 @@ _founders of Pueblo Lavanda, she is well recognized in the village as she was a 
 
 > `Sprite:`![tyhma](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/npcs/5.png)
 
+![moodboard](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/moodboards/Pomo.png)
+
 **Kuolema - Reaper**
 
 Tall man, he is serious and formal, always speaks in a formal register, he will say the same to 
@@ -99,6 +106,8 @@ _Representation of death in hearth, shown as a tall man with a great sickle, he 
 _cemetery because he is tired of the souls that have been bothering him for centuries._
 
 > `Sprite:`![tyhma](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/npcs/6.png)
+
+![moodboard](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/moodboards/Kuolema.png)
 
 ## Secondary NPCs
 
@@ -113,10 +122,6 @@ _cemetery because he is tired of the souls that have been bothering him for cent
 > `Sprite:`![woodcutter](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/npcs/woodcutter.png)
 * Tailor: Weaves using the same web as the spiders of the forest.
 > `Sprite:`![tailor](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/npcs/tailor.png)
-* Thief: She’s just trying to rob in the graves, searching for money or valuable items
-> `Sprite:`
-* Village guardian: As the forest is so dangerous, he is responsible of keeping the town safe.
-> `Sprite:`
 
 ## Enemies
 

@@ -4,6 +4,9 @@ We present UnderEvil from FM Studios, a group of exciting students working on a 
 # Screenshot 
 
 # Behind FM Studios
+
+![logo](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Screenshots/fmstudios_logo.png)
+
 We are 7 members on our team. A group of people with a lot of ideas and a desire to create an enjoyable game!
 * Aitor Álvarez - Team Leader - [@AitorAlvarez17](https://github.com/AitorAlvarez17)
 * Oscar Cuatrecasas - Code - [@oca99](https://github.com/OCA99)

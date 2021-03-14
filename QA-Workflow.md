@@ -16,11 +16,11 @@ Because of this, we came up with two main QA processes in order as well as a Com
 ### Notion system
 We have integrated all the required points for each assignment inside Notion, a web that allows us to use the agile system to manage our project. By separating each task into tickets we can keep a clear tracking of how the project is been developed, how much work have we done and how much work is still remaining. Completing all the points means that we have completed all the points requested for each delivery, and anything extra would be an add-on.
 Assignment 1 in Notion:
-![Assignment 1 header](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/QAWorkflow/assigment_1_header.PNG)
+![Assignment 1 header](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/QAWorkflow/assignment_1_header.PNG)
 
 This is the structure of each ticket in all the deliveries, they have the status property (as will be explained at the end with the bug explanation) as well as a description and who is completing the task.
 
-![Assignment 1 ticket](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/QAWorkflow/assigment_1_ticket.PNG)
+![Assignment 1 ticket](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/QAWorkflow/assignment_1_ticket.PNG)
 
 On top of this system, we have integrated two analysis systems to maintain the quality of our product:
 

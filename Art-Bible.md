@@ -150,6 +150,8 @@ Fongus:
 
 ### Boss: Garbagedon
 
+![garbagedon](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/monsters/SawersMonsters/garbagedon.png)
+
 ## Objects
 
 ### Weapons and armors

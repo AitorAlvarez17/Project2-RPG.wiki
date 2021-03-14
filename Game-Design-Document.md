@@ -79,20 +79,20 @@ This is the last main area, after completing the graveyard puzzle the player dis
 # Stats Definition
 ## Characters abilities
 
-| Character       | Ability                | Ability description                                              | Stats  | Availability  |
-| --------------- | ---------------------- | ---------------------------------------------------------------- | ------ | ------------- |
-| Wizard Toisto   | Cursing Orb            | Hurts the enemy and decreases its life                           |        |               |
-|                 | Rejuvity Spell         | Increases the player's life                                      |        |               |
-|                 | Infinity Thorns        | Hurts the enemy and decreases its life a little bit every turn   |        |               |
-| Warrior Toisto  | Sword Slash            | Hurts the enemy and decreases its life                           |        |               |
-|                 | Indestructible Shield  | Decreases the next enemy attack                                  |        |               |
-|                 | Sublime Smite          | Hurts the enemy and decreases its life                           |        |               |
-| Archer Toisto   | Swift Shot             | Hurts the enemy and decreases its life                           |        |               |
-|                 | Heart Struck           | Paralyzes the enemy during two turns                             |        |               |
-|                 | Hawk's Eye             | Hurts the enemy and decreases its life                           |        |               |
-| Tyhma           | Paper Shot             | Hurts the enemy and decreases its life                           |        |               |
-|                 | Stone Shot             | Hurts the enemy and decreases its life                           |        |               |
-|                 | Diamond Shot           | Hurts the enemy and decreases its life                           |        |               |
+| Character       | Ability                | Ability description                                              | Stats  | Availability      |
+| --------------- | ---------------------- | ---------------------------------------------------------------- | ------ | ----------------- |
+| Wizard Toisto   | Cursing Orb            | Hurts the enemy and decreases its life                           | -2 hp  | Every turn        |
+|                 | Rejuvity Spell         | Increases the player's life                                      | +3 hp  | Every 3 turns     |
+|                 | Infinity Thorns        | Hurts the enemy and decreases its life a little bit every turn   | -1 hp  | Once every battle |
+| Warrior Toisto  | Sword Slash            | Hurts the enemy and decreases its life                           | -2 hp  | Every turn        |
+|                 | Indestructible Shield  | Decreases the next enemy attack                                  | -2 ad  | Every 3 turns     |
+|                 | Sublime Smite          | Hurts the enemy and decreases its life                           | -4 hp  | Every 3 turns     |
+| Archer Toisto   | Swift Shot             | Hurts the enemy and decreases its life                           | -2 hp  | Every turn        |
+|                 | Heart Struck           | Paralyzes the enemy during two turns                             |   -    | Every 10 turns    |
+|                 | Hawk's Eye             | Hurts the enemy and decreases its life                           | -4 hp  | Every 3 turns     |
+| Tyhma           | Paper Shot             | Hurts the enemy and decreases its life                           | -1 hp  | Every turn        |
+|                 | Stone Shot             | Hurts the enemy and decreases its life                           | -2 hp  | Every 3 turns     |
+|                 | Diamond Shot           | Hurts the enemy and decreases its life                           | -4 hp  | Every 5 turns     |
 
 # Quests
 

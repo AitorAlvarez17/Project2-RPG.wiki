@@ -1,4 +1,4 @@
-#### Index
+# Content
 
 - [Introduction](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Tech-Design-Document#introduction)
 - [Technical Goals](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Tech-Design-Document#technical-goals)
@@ -12,11 +12,11 @@
 
 
 
-#### Introduction
+# Introduction
 
 The purpose of this document is to outline the project in terms of the tech stack that will be used. It will serve as a reference point to all team members during the development process. The rules specified in this document must be followed in order to circumvent certain problems that may arise during the development of the game.
 
-#### Technical goals
+# Technical goals
 
 This project serves as a way to put into practice all we have learned during the last two years of university. Therefore, the technical goals will be:
 
@@ -26,7 +26,7 @@ This project serves as a way to put into practice all we have learned during the
 - Game state saving and loading.
 - Enemy battle AI.
 
-#### Target Platform and Hardware
+# Target Platform and Hardware
 
 - The game will be developed using C++
 
@@ -39,7 +39,7 @@ This project serves as a way to put into practice all we have learned during the
   | Memory   | 200MB                |
   | Storage  | 200MB                |
 
-#### Development Tools
+# Development Tools
 
 - Visual Studio 2019 for programming.
 - Tiled for level design.
@@ -48,7 +48,7 @@ This project serves as a way to put into practice all we have learned during the
 - Notion for project management.
 - GitHub for version control.
 
-#### Performance Budget
+# Performance Budget
 
 The game will have the following performance specifications:
 
@@ -57,22 +57,22 @@ The game will have the following performance specifications:
 - Keyboard and Gamepad both supported for input.
 - VSync support.
 
-#### Coding Conventions
+# Coding Conventions
 
 - [Coding conventions](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Code-Conventions)
 
-#### External libraries
+# External libraries
 
 - [C++ STL](https://www.cplusplus.com/reference/stl/)
 - [SDL](https://www.libsdl.org/)
 - [PugiXML](https://pugixml.org/)
 - [Optick](https://optick.dev/)
 
-#### Build delivery method
+# Build delivery method
 
 Builds will be delivered using the GitHub releases system. The build process will be automated using GitHub actions.
 
-#### Version list
+# Version list
 
 - Vertical slice: All game systems implemented and a short playable version that demonstrates all of them.
 - Alpha: A fully playable version of the game.

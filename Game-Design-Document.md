@@ -79,14 +79,20 @@ This is the last main area, after completing the graveyard puzzle the player dis
 # Stats Definition
 ## Characters abilities
 
-| Character                           | Ability        | Ability description  | Stats  | Availability  |
-| ----------------------------------- | -------------- | -------------------- | ------ | ------------- |
-|                                     | 6th March      | 6th March            |        |               |
-|                                     | 6th March      | 6th March            |        |               |
-|                                     | 6th March      | 6th March            |        |               |
-|                                     | 6th March      | 6th March            |        |               |
-|                                     | 6th March      | 6th March            |        |               |
-|                                     | 6th March      | 6th March            |        |               |
+| Character       | Ability                | Ability description  | Stats  | Availability  |
+| --------------- | ---------------------- | -------------------- | ------ | ------------- |
+| Wizard Toisto   | Cursing Orb            | 6th March           |        |               |
+|                 | Rejuvity Spell         | 6th March            |        |               |
+|                 | Infinity Thorns        | 6th March            |        |               |
+| Warrior Toisto  | Sword Slash            | 6th March            |        |               |
+|                 | Indestructible Shield  | 6th March            |        |               |
+|                 | Sublime Smite          | 6th March            |        |               |
+| Archer Toisto   | Sword Slash            | 6th March            |        |               |
+|                 | Indestructible Shield  | 6th March            |        |               |
+|                 | Sublime Smite          | 6th March            |        |               |
+| Tyhma           | Sword Slash            | 6th March            |        |               |
+|                 | Indestructible Shield  | 6th March            |        |               |
+|                 | Sublime Smite          | 6th March            |        |               |
 
 # Quests
 

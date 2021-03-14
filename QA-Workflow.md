@@ -71,7 +71,7 @@ The status property will indicate if the bus has been fixed if it's been fixed o
 
 # Final Analysis
 
-Using The previous methods we will be able to know what we have to do in order to maintain the overall quality of the game. This system is not flawless so we will be updating our system through the whole process to maintain the quality of our work as well.
+Using the previous methods we will be able to know what we have to do in order to maintain the overall quality of the game. This system is not flawless so we will be updating our system through the whole process to maintain the quality of our work as well.
 
 
 

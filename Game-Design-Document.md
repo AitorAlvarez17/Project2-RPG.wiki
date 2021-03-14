@@ -4,6 +4,7 @@
 * [Narrative Structure](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Game-Design-Document#narrative-structure)
 * [Controls & Gameplay Features](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Game-Design-Document#controls--gameplay-features)
 * [Map](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Game-Design-Document#map)
+* [Stats Definition](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Game-Design-Document#stats-definition)
 * [Quests](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Game-Design-Document#quests)
 * [Puzzles](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Game-Design-Document#puzzles)
 
@@ -75,7 +76,7 @@ This is the last main area, after completing the graveyard puzzle the player dis
 ## Full Map
 ![Map](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/gamedesigndocument/map_all.png)
 
-# Stats Definitions
+# Stats Definition
 ## Characters abilities
 
 | Character                           | Ability        | Ability description  | Stats  | Availability  |

@@ -164,6 +164,8 @@ Every gear object has 5 variations which modify the stats.
 |         | Poison arrows   | Reduces the enemy's attack          | -2 ad  |
 |         | Thunder arrows  | Increases the player's attack       | +2 ad  |
 
+## Enemies
+Both the enemy's health points and attack damage are related to its level. 
 
 # Quests
 

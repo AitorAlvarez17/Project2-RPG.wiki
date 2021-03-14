@@ -37,7 +37,7 @@ The QA workflow will be divided into 4 main milestones, representing each assign
 
 ### Alpha 
 ![Assignment 3](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Screenshots/Qa%20Workflow/Assigment%203.PNG)
-[third Assignment link](https://www.notion.so/54732c49ecc3428ea67001613023ec6e?v=017e7ad0f5bd4d68b8f9167f1dc01cfe)
+[Third Assignment link](https://www.notion.so/54732c49ecc3428ea67001613023ec6e?v=017e7ad0f5bd4d68b8f9167f1dc01cfe)
 
 ### Gold 
 ![Assignment 4](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Screenshots/Qa%20Workflow/Assigment%204.PNG)

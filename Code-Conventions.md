@@ -1,6 +1,12 @@
-## C++ Coding Style Conventions
+# Content
+* [Introduction]()
+* [C++ Coding Style Conventions]()
+* [Files and Directory Conventions]()
 
-Here it is a list with some of the conventions used in this project template:
+# Introduction
+Here it is a list with some of the conventions used in this project template. It is important that all developers in the team follow the same conventions.
+
+# C++ Coding Style Conventions
 
 Code element | Convention | Example
 --- | :---: | ---
@@ -38,7 +44,7 @@ void SomeFunction()
 
  - Trailing spaces MUST be avoided!
  
- ## Files and Directories Naming Conventions
+# Files and Directories Naming Conventions
  
   - Directories will be named using `TitleCase` : `Assets/Audio/Music`
   

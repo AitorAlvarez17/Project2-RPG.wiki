@@ -41,15 +41,15 @@ The QA workflow will be divided into 4 main milestones, representing each assign
 [First Assignment link](https://www.notion.so/4dee1aa366e348768a587a1b82e84643?v=0edd7077655f40ee84e6198e60c9741a)
 
 ### Vertical Slice
-![Assignment 2](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/QAWorkflow/assigment_2.PNG)
+![Assignment 2](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/QAWorkflow/assignment_2.PNG)
 [Second Assignment link](https://www.notion.so/05ec581cb4484820a2f464efe18ffa19?v=39eadc445bc944b29404060939b40d9b)
 
 ### Alpha 
-![Assignment 3](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/QAWorkflow/assigment_3.PNG)
+![Assignment 3](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/QAWorkflow/assignment_3.PNG)
 [Third Assignment link](https://www.notion.so/54732c49ecc3428ea67001613023ec6e?v=017e7ad0f5bd4d68b8f9167f1dc01cfe)
 
 ### Gold 
-![Assignment 4](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/QAWorkflow/assigment_4.PNG)
+![Assignment 4](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/QAWorkflow/assignment_4.PNG)
 [Fourth Assignment link](https://www.notion.so/464a8b75af5743ca85ad897eeb06caa1?v=dbf5620c86974a89bf025fc9da88caba)
 
 # Software

@@ -169,9 +169,13 @@ Both the enemy's health points and attack damage are related to its level.
 
 # Quests
 There are three quests in UnderEvil, two given by npc characters and one given by the story itself.
+
 The first quest is given by the innkeeper. In this quest, the player has to go to the cementery and kill all the skeletons that are roaming around in order to gain some money.
+
 In the second quest, given by the blacksmith, the player has to go back to the woods, collect some wood and bring it back to the smithy in exchange for money.
+
 Finally, the third quest is given after the second hand, Tyhma, is kidnapped by a monster. In this quest, the player has to follow the monster who captured their friend and free him by solving a puzzle (explained [here](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Game-Design-Document#puzzles)).
+
 # Puzzles
 There are three puzzles in total in the game. The first one can be found at the cemetery and it opens the entrance to the sewers. In order to solve the puzzle, players must touch the graves of the cemetery in a certain order. In case that they touch the correct grave an affirmation sound effect will play, but if the grave is not the one the player is supposed to touch, a sound effect indicating that it is incorrect will play and the player will have to start over. After touching all the graves in the correct order, the entrance will open.
 

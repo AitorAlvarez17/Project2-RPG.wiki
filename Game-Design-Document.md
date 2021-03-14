@@ -13,9 +13,9 @@
 - **Exploring**: There are items scattered around the map and players can only find them if they explore outside of the quests.
 
 # Narrative Structure
-I wake up after a sudden movement. I can notice someone is shaking me and asking me to wake up. When I open my eyes, I see a *small, funny-looking* man, smiling at me. He seemed surprised I finally woke up. Suddenly, I notice a piercing pain striking in my head. What is going on? I look around me and all I see are trees. My pockets are empty and I’m covered in leaves and dirt.
+I wake up after a sudden movement. I can notice someone is shaking me and asking me to wake up. When I open my eyes, I see a small, funny-looking man, smiling at me. He seemed surprised I finally woke up. Suddenly, I notice a piercing pain striking in my head. What is going on? I look around me and all I see are trees. My pockets are empty and I’m covered in leaves and dirt.
 
-It seems like this stranger is also confused about what is happening. I ask him who he is, and he answers that his name is Tyhma. For some reason, his name and his *round* face seem familiar, but I can’t remember meeting him. He asks about me, and I tell him my name is Toisto. After saying my name, I realize that I don’t remember anything else about me. My mind is completely wiped out.
+It seems like this stranger is also confused about what is happening. I ask him who he is, and he answers that his name is Tyhma. For some reason, his name and his round face seem familiar, but I can’t remember meeting him. He asks about me, and I tell him my name is Toisto. After saying my name, I realize that I don’t remember anything else about me. My mind is completely wiped out.
 
 ...
 

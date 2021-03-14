@@ -25,7 +25,7 @@ It seems like this stranger is also confused about what is happening. I ask him 
 
 ...
 
-To continue reading click [here](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/gamedesigndocument/story_plot.md).
+To continue reading click [here](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/GDD/story_plot.md).
 
 # Controls & Gameplay features
 - The objective of this game is to break the loop, and players can do so by writing in the diary right after discovering the truth and before losing the memory again. This way, next time they lose the memory they know exactly what their purpose  is without having to repeat the loop and risking losing the memory again.
@@ -60,26 +60,26 @@ There are four main areas that the player will be able to explore during the gam
 ## Forest
 This is the starting area, where the player wakes up, faces their first enemies and later on returns for the completion of sidequests. It is in this area where every story ends, both the loop ending or the true ending.
 
-![Forest](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/gamedesigndocument/map_forest.png)
+![Forest](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/GDD/map_forest.png)
 
 ## Town
 Second main area of the game. Here the player will be able to interact with NPC's, get quests from the tavern and also buy better equipment in the blacksmith.
 
-![Town](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/gamedesigndocument/map_town.png)
+![Town](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/GDD/map_town.png)
 
 ## Graveyard
 The graveyard, above the town, is designed after a religious cross and it is a place filled with skeletons, where the player will go for a quest, and discover that there is a secret entrance to the sewers, a place not known by anyone.
 
-![Graveyard](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/gamedesigndocument/map_graveyard.png)
+![Graveyard](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/GDD/map_graveyard.png)
 
 ## Sewers
 This is the last main area, after completing the graveyard puzzle the player discovers this place, filled with far worse enemies than the graveyard. It is also the place where we find out who we really are.
 
-![Sewers](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/gamedesigndocument/map_sewers.png)
+![Sewers](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/GDD/map_sewers.png)
 
 ## Full Map
 
-![Map](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/gamedesigndocument/map_all.png)
+![Map](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/GDD/map_all.png)
 
 # Stats Definition
 ## Characters stats
@@ -184,12 +184,12 @@ Finally, the third quest is given after the second hand, Tyhma, is kidnapped by 
 # Puzzles
 There are three puzzles in total in the game. The first one can be found at the cemetery and it opens the entrance to the sewers. In order to solve the puzzle, players must touch the graves of the cemetery in a certain order. In case that they touch the correct grave an affirmation sound effect will play, but if the grave is not the one the player is supposed to touch, a sound effect indicating that it is incorrect will play and the player will have to start over. After touching all the graves in the correct order, the entrance will open.
 
-![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/gamedesigndocument/puzzle_1.PNG)
+![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/GDD/puzzle_1.PNG)
 
 The second puzzle is located at the sewers, after the second hand is kidnapped by a monster. The cage where the players’ friend is locked in can be unlocked with a pin, which is written on a poster on the wall. To successfully solve the puzzle, players can’t be caught by the guard monster and to avoid being seen they must hide behind a box that can be found in the room. The guard always follows the same path, so that players can anticipate its movements. After marking the correct pin, both the player and the second hand must sneak out of the room.
 
-![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/gamedesigndocument/puzzle_2.PNG)
+![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/GDD/puzzle_2.PNG)
 
 The third and final puzzle can be found once the loop has been broken and the player is trying to acquire the magic gem. The gem is embedded in a rock and in order to get it out players must decode a text. This text is written in a foreign language and a paper with our alphabet translated into the other language can be found in the diary. Players must grab said paper and use it to decrypt the message. Once written, the gem will pop out of the rock.
 
-![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/gamedesigndocument/puzzle_3.PNG)
+![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/GDD/puzzle_3.PNG)

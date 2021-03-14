@@ -188,7 +188,7 @@ Fongus:
 
 > `Art`:![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/arsenal/icons/consumables/rpg_icons_129.png)
 
-* Mana Potion
+* Experience Potion
 
 > `Art`:![image](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/artobjects/arsenal/icons/consumables/rpg_icons_130.png)
 

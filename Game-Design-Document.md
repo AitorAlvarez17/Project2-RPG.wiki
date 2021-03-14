@@ -75,6 +75,18 @@ This is the last main area, after completing the graveyard puzzle the player dis
 ## Full Map
 ![Map](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/gamedesigndocument/map_all.png)
 
+# Stats Definitions
+## Characters abilities
+
+| Character                           | Ability        | Ability description  | Stats  | Availability  |
+| ----------------------------------- | -------------- | -------------------- | ------ | ------------- |
+|                                     | 6th March      | 6th March            |        |               |
+|                                     | 6th March      | 6th March            |        |               |
+|                                     | 6th March      | 6th March            |        |               |
+|                                     | 6th March      | 6th March            |        |               |
+|                                     | 6th March      | 6th March            |        |               |
+|                                     | 6th March      | 6th March            |        |               |
+
 # Quests
 
 # Puzzles

@@ -1,7 +1,7 @@
 # Content
 * [Introduction](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Code-Conventions#introduction)
 * [C++ Coding Style Conventions](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Code-Conventions#c-coding-style-conventions)
-* [Files and Directory Conventions]()
+* [Files and Directory Conventions](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Code-Conventions#files-and-directories-naming-conventions)
 
 # Introduction
 Here it is a list with some of the conventions used in this project template. It is important that all developers in the team follow the same conventions.

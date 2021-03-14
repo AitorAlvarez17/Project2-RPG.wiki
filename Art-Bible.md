@@ -1,16 +1,24 @@
+# Content
+* [Introduction]()
+* [Art Style]()
+* [Settings]()
+* [Heads-Up Display]()
+* [Characters and Enemies]()
+
+# Introduction
 In this document you will be able to find all the aspects related with the appearance and feel for the game. It provides descriptions, concept art, screenshots and references for all the character models, terrain, in-game assets and HUD.
 
-## Art Style
+# Art Style
 
 The world style of our game is a classic look alike 8 bit RPG. The overall feel should put the player in a sense of adventure where they can feel the intensity of the story. The game takes place in the region of Yleissopimuksia. Therefore, the style of the game and the region will oscillate from the calmed and clear ambient of the forest, where greens and yellows predominate to the nauseating feeling of the sewers, where brown shapes make the area a little bit sickening. We also have the village, where we can fins a equilibrium between all the color palette of the tile-map, always with brights and highly saturated colors. To end up we have the graveyard, where we can find dark tones in low lighted colors, moving from magenta to black shades. We will put ourselves in Toisto's body, and with the company of Tyhma.
 
-## Settings
+# Settings
 
 Every location in the world is viewed through a topdown 2D orthographic tile based view. All the map is designed to give the player the feeling of a real RPG world. 
 
-## Heads Up Display (HUD)
+# Heads Up Display (HUD)
 
-As you can read on the wiki page about the GUI Design Document the only hud that will be displayed will be the minimap and the dialogue in case it is necessary, here you can see the artistic view of them.
+As you can read on the wiki page about the GUI Design Document the only HUD that will be displayed will be the minimap and the dialogue in case it is necessary, here you can see the artistic view of them.
 
 ![dialogue](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/hud/dialogue.png)
 ![minimap](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/hud/minimap.png)

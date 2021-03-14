@@ -1,7 +1,7 @@
 # Content
 * [Game Pillars](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Game-Design-Document#game-pillars)
 * [Controls & Gameplay Features](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Game-Design-Document#controls--gameplay-features)
-* [Quests and Puzzle Solutions]()
+* [Quests and Puzzle Solutions](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Game-Design-Document#quests-and-puzzle-solutions)
 
 # Game Pillars
 - **Story**: This is a heavily story focused game. The whole development is built around the narrative.

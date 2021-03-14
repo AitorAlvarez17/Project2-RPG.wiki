@@ -1,5 +1,6 @@
 # Content
 * [Game Pillars](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Game-Design-Document#game-pillars)
+* [Narrative Structure]()
 * [Controls & Gameplay Features](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Game-Design-Document#controls--gameplay-features)
 * [Quests](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Game-Design-Document#quests)
 * [Puzzles](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Game-Design-Document#puzzles)
@@ -10,6 +11,15 @@
 - **Mystery**: The main story of the game is a mystery to the characters and players so, by following certain quests, they are able to solve the mystery and finish the game.
 - **Puzzle solving:** There are a total of three puzzles throughout the game and they are an intellectual challenge to the player, since the solution is not provided in the game.
 - **Exploring**: There are items scattered around the map and players can only find them if they explore outside of the quests.
+
+# Narrative Structure
+I wake up after a sudden movement. I can notice someone is shaking me and asking me to wake up. When I open my eyes, I see a *small, funny-looking* man, smiling at me. He seemed surprised I finally woke up. Suddenly, I notice a piercing pain striking in my head. What is going on? I look around me and all I see are trees. My pockets are empty and I’m covered in leaves and dirt.
+
+It seems like this stranger is also confused about what is happening. I ask him who he is, and he answers that his name is Tyhma. For some reason, his name and his *round* face seem familiar, but I can’t remember meeting him. He asks about me, and I tell him my name is Toisto. After saying my name, I realize that I don’t remember anything else about me. My mind is completely wiped out.
+
+...
+
+To continue reading click [here](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/gamedesigndocument/story_plot.md).
 
 # Controls & Gameplay features
 - The objective of this game is to break the loop, and players can do so by writing in the diary right after discovering the truth and before losing the memory again. This way, next time they lose the memory they know exactly what their purpose  is without having to repeat the loop and risking losing the memory again.
@@ -37,8 +47,6 @@ Gamepad controls:
 - **left arrow:** to open the character menu
 
 # Quests
-
-To continue reading click [here](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/gamedesigndocument/story_plot.md).
 
 # Puzzles
 There are three puzzles in total in the game. The first one can be found at the cemetery and it opens the entrance to the sewers. In order to solve the puzzle, players must touch the graves of the cemetery in a certain order. In case that they touch the correct grave an affirmation sound effect will play, but if the grave is not the one the player is supposed to touch, a sound effect indicating that it is incorrect will play and the player will have to start over. After touching all the graves in the correct order, the entrance will open.

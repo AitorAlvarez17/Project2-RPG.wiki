@@ -63,7 +63,7 @@ _and as a result of it he stays in the loop with him._
 
 > `Sprite:`![tyhma](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/npcs/3.png)
 
-> `Evil Sprite:`![eviltyhma](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/npcs/3.png)
+> `Evil Sprite:`![eviltyhma](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/npcs/evil3.png)
 
 ![moodboard](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/moodboards/Thyma.png)
 

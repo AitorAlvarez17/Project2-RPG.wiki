@@ -139,6 +139,15 @@ Every gear object has 5 variations which modify the stats.
 |         | Vest       | +5 hp  |
 |         | Leggings   | +2 hp  |
 |         | Boots      | +3 hp  |
+
+### Weapons
+| Class          | Object           |
+| -------------- | ---------------- |
+| Wizard Toisto  | Enchantment Book |
+| Warrior Toisto | Sword            |
+| Archer Toisto  | Bow and Arrows   |
+| Tyhma          | Slingshot        |
+
 # Quests
 
 # Puzzles

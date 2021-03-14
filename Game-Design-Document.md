@@ -124,6 +124,21 @@ Every gear object has 5 variations which modify the stats.
 | Mythic     | Purple | +8 ad/+8 hp   |
 | Legendary  | Yellow | +12 ad/+12 hp |
 
+### Armor
+| Class   | Object     | Stats  |
+| ------- | ---------- | ------ |
+| Wizard  | Wizard hat | +3 hp  |
+|         | Cloak      | +5 hp  |
+|         | Leggings   | +2 hp  |
+|         | Boots      | +3 hp  |
+| Warrior | Helmet     | +3 hp  |
+|         | Chestplate | +5 hp  |
+|         | Pants      | +2 hp  |
+|         | Boots      | +3 hp  |
+| Archer  | Hood       | +3 hp  |
+|         | Vest       | +5 hp  |
+|         | Leggings   | +2 hp  |
+|         | Boots      | +3 hp  |
 # Quests
 
 # Puzzles

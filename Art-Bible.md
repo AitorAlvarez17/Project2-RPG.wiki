@@ -114,7 +114,7 @@ _cemetery because he is tired of the souls that have been bothering him for cent
 
 ![moodboard](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/moodboards/Kuolema.png)
 
-## Secondary NPCs
+## Sidelines NPCs
 
 * Customer 1: Drunk young man, outgoing and jerking all the time.
 > `Sprite:`![customer1](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/docs/artbible/npcs/customer.png)

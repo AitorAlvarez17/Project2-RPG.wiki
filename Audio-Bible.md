@@ -71,7 +71,7 @@ Music | Situation
 [town_house.wav](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Output/Assets/Audio/Music/town_house.wav) | Played while the player is inside NPC houses inside the town.
 [town_blacksmith.wav](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Output/Assets/Audio/Music/town_blacksmith.wav) | Played while the player is inside the blacksmith inside the town.
 [town_tavern.wav](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Output/Assets/Audio/Music/town_tavern.wav) | Played while the player is inside the tavern inside the town.
-graveyard_main.wav | Played while the player is inside the graveyard.
+[graveyard_main.wav](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Output/Assets/Audio/Music/graveyard_main.wav) | Played while the player is inside the graveyard.
 [graveyard_battle.wav](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Output/Assets/Audio/Music/graveyard_battle.wav) | Played during battles inside the graveyard.
 [sewers_main.wav](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Output/Assets/Audio/Music/sewers_main.wav) | Played while the player is inside the sewers.
 [sewers_battle.wav](https://github.com/AitorAlvarez17/Project2-RPG/blob/master/Output/Assets/Audio/Music/sewers_battle.wav) | Played during battles inside the sewers.

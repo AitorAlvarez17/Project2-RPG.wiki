@@ -1,6 +1,6 @@
 
 # Content
-* [Introduction]()
+* [Introduction](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Audio-Bible#introduction)
 * [Audio Pillars](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Audio-Bible#audio-pillars)
 * [Technology](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Audio-Bible#technology)
 * [Naming Conventions](https://github.com/AitorAlvarez17/Project2-RPG/wiki/Audio-Bible#naming-conventions)
